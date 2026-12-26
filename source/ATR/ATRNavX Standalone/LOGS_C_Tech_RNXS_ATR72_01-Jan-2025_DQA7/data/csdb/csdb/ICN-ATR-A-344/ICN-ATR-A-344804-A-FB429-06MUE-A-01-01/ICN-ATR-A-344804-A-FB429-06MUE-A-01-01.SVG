@@ -1,0 +1,1869 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd" [
+ <!ATTLIST g apsname CDATA #IMPLIED>
+]>
+
+<!-- Generator: Creation Date:2023-10-21 by DrawSVG v11.0.1 build 12129
+  TechSVG Profile Copyright(c) 2012-2019 Larson Software Technology, Inc.
+--> 
+<svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:ev="http://www.w3.org/2001/xml-events"
+ version="1.1"
+ width="1025.86pt" height="593.86pt"
+ viewBox="0.00 0.00 1025.86 593.86"
+ stroke-linejoin="round" stroke-linecap="round" fill="none" fill-rule="evenodd"
+ preserveAspectRatio="xMidYMid meet"
+ zoomAndPan="magnify">
+
+<desc>
+"ProfileId:S1000D""ProfileEd:4.1""ColourClass:colour""Source:IGE-XAO/SEE (converted by CTS/MetaTrans v4.00.00 [RHEL6.10])""Date:20231018"
+</desc>
+
+<rect fill="#FFFFFF" stroke="none" x="0" y="0" width="1025.86pt" height="593.86pt" />
+
+<defs>
+<clipPath id="cp450225149">
+ <path clip-rule="evenodd" d=" M0 1 L1024.86 1 L1024.86 593.86 L0 593.86 Z"/>
+</clipPath>
+</defs>
+
+<!--start metafileId:pictureId-ICN-ATR-A-344804-A-FB429-06MUE-A-01-01:ICN-ATR-A-344804-A-FB429-06MUE-A-01-01-->
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M7.08 8.92l0 -4.24M7.08 8.92"/>
+<path  stroke="#000000" stroke-width="0.51" d="M107.61 8.92l0 -4.24M107.61 8.92"/>
+<path  stroke="#000000" stroke-width="0.51" d="M7.08 8.92l-4.25 0M7.08 8.92"/>
+<path  stroke="#000000" stroke-width="0.51" d="M7.08 99.2l-4.25 0M7.08 99.2"/>
+<path  stroke="#000000" stroke-width="0.51" d="M7.08 189.47l-4.25 0M7.08 189.47"/>
+<path  stroke="#000000" stroke-width="0.51" d="M7.08 279.74l-4.25 0M7.08 279.74"/>
+<path  stroke="#000000" stroke-width="0.51" d="M7.08 370.86l-4.25 0M7.08 370.86"/>
+<path  stroke="#000000" stroke-width="0.51" d="M7.08 460.57l-4.25 0M7.08 460.57"/>
+<path  stroke="#000000" stroke-width="0.51" d="M7.08 550.84l-4.25 0M7.08 550.84"/>
+<path  stroke="#000000" stroke-width="0.51" d="M208.14 8.92l0 -4.24M208.14 8.92"/>
+<path  stroke="#000000" stroke-width="0.51" d="M308.68 8.92l0 -4.24M308.68 8.92"/>
+<path  stroke="#000000" stroke-width="0.51" d="M409.21 8.92l0 -4.24M409.21 8.92"/>
+<path  stroke="#000000" stroke-width="0.51" d="M509.74 8.92l0 -4.24M509.74 8.92"/>
+<path  stroke="#000000" stroke-width="0.51" d="M610.27 8.92l0 -4.24M610.27 8.92"/>
+<path  stroke="#000000" stroke-width="0.51" d="M710.8 8.92l0 -4.24M710.8 8.92"/>
+<path  stroke="#000000" stroke-width="0.51" d="M811.33 8.92l0 -4.24M811.33 8.92"/>
+<path  stroke="#000000" stroke-width="0.51" d="M911.87 8.92l0 -4.24M911.87 8.92"/>
+<path  stroke="#000000" stroke-width="0.51" d="M1013.53 8.92l0 -4.24M1013.53 8.92"/>
+<g transform="translate(845.88,591.88)">
+<text x="0" y="0" textLength="119.51" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">ICN-ATR-A-344804-A-FB429-06MUE-A-01-01</text>
+</g>
+
+<g transform="translate(55.79,8.07)">
+<text x="0" y="0" textLength="2.83" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">1</text>
+</g>
+
+<g transform="translate(156.32,8.07)">
+<text x="0" y="0" textLength="2.83" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">2</text>
+</g>
+
+<g transform="translate(256.85,8.07)">
+<text x="0" y="0" textLength="2.83" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">3</text>
+</g>
+
+<g transform="translate(357.38,8.07)">
+<text x="0" y="0" textLength="2.83" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">4</text>
+</g>
+
+<g transform="translate(457.92,8.07)">
+<text x="0" y="0" textLength="2.83" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">5</text>
+</g>
+
+<g transform="translate(558.45,8.07)">
+<text x="0" y="0" textLength="2.83" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">6</text>
+</g>
+
+<g transform="translate(658.98,8.07)">
+<text x="0" y="0" textLength="2.83" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">7</text>
+</g>
+
+<g transform="translate(759.51,8.07)">
+<text x="0" y="0" textLength="2.83" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">8</text>
+</g>
+
+<g transform="translate(860.04,8.07)">
+<text x="0" y="0" textLength="2.83" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">9</text>
+</g>
+
+<g transform="translate(959.16,8.07)">
+<text x="0" y="0" textLength="5.66" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">10</text>
+</g>
+
+<g transform="translate(1.13,57.60)">
+<text x="0" y="0" textLength="3.40" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">A</text>
+</g>
+
+<g transform="translate(1.13,148.15)">
+<text x="0" y="0" textLength="3.40" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">B</text>
+</g>
+
+<g transform="translate(0.99,238.71)">
+<text x="0" y="0" textLength="3.68" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">C</text>
+</g>
+
+<g transform="translate(0.99,329.27)">
+<text x="0" y="0" textLength="3.68" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">D</text>
+</g>
+
+<g transform="translate(1.13,419.82)">
+<text x="0" y="0" textLength="3.40" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">E</text>
+</g>
+
+<g transform="translate(1.27,510.38)">
+<text x="0" y="0" textLength="3.12" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">F</text>
+</g>
+
+<g transform="translate(530.41,563.30)">
+<text x="0" y="0" textLength="207.86" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">UNLESS OTHERWISE SPECIFIED PREFIX ALL WIRE IDENTIFICATION WITH ATA 3448</text>
+</g>
+
+<g transform="translate(530.41,573.48)">
+<text x="0" y="0" textLength="156.32" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">UNLESS OTHERWISE SPECIFIED ALL WIRES ARE CF24 GAUGE</text>
+</g>
+
+<g transform="translate(530.41,583.67)">
+<text x="0" y="0" textLength="136.78" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">UNLESS OTHERWISE SPECIFIED ALL ROUTES ARE 1M </text>
+</g>
+
+<g transform="translate(502.94,563.30)">
+<text x="0" y="0" textLength="16.99" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">NOTE :</text>
+</g>
+
+<path  stroke="#000000" stroke-width="0.51" d="M169.91 296.16l0 14.15M169.91 296.16"/>
+<path  stroke="#009900" stroke-width="0.51" d=" M56.64 232.48 L176.99 232.48 M56.64 232.48"/>
+</g>
+<g id="grobject.WRSYMB_1" apsname="3448-0065-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M56.64 232.48 L176.99 232.48 M56.64 232.48"/>
+<path  d="M127.43 87.31L368.14 87.31L368.14 80.52L127.43 80.52Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M127.43 296.16 L311.51 296.16 M127.43 296.16"/>
+</g>
+<g id="grobject.WRSYMB_2" apsname="3448-0064-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M127.43 296.16 L311.51 296.16 M127.43 296.16"/>
+<path  d="M127.43 101.46L321.99 101.46L321.99 377.66L453.1 377.66L453.1 370.3L329.35 370.3L329.35 94.67L127.43 94.67Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M311.51 296.16 L311.51 232.48 M311.51 296.16"/>
+</g>
+<g id="grobject.WRSYMB_3" apsname="3448-0063-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M311.51 296.16 L311.51 232.48 M311.51 296.16"/>
+<path  d="M127.43 115.61L315.19 115.61L315.19 377.66L205.31 377.66L205.31 384.45L321.99 384.45L321.99 108.82L127.43 108.82Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M311.51 232.48 L205.31 232.48 M311.51 232.48"/>
+</g>
+<g id="grobject.WRSYMB_4" apsname="3448-3257-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M311.51 232.48 L205.31 232.48 M311.51 232.48"/>
+<path  d="M56.64 236.16L176.99 236.16L176.99 228.8L56.64 228.8Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M481.42 83.92 L835.41 83.92 M481.42 83.92"/>
+</g>
+<g id="grobject.WRSYMB_5" apsname="3448-0070-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M481.42 83.92 L835.41 83.92 M481.42 83.92"/>
+<path  d="M127.43 299.55L315.19 299.55L315.19 228.8L205.31 228.8L205.31 236.16L307.83 236.16L307.83 292.76L127.43 292.76Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M835.41 161.74 L771.69 161.74 M835.41 161.74"/>
+</g>
+<g id="grobject.WRSYMB_6" apsname="3448-0068-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M835.41 161.74 L771.69 161.74 M835.41 161.74"/>
+<path  d="M127.43 313.7L453.1 313.7L453.1 306.91L127.43 306.91Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M757.53 154.66 L679.65 154.66 M757.53 154.66"/>
+</g>
+<g id="grobject.WRSYMB_7" apsname="3448-3260-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M757.53 154.66 L679.65 154.66 M757.53 154.66"/>
+<path  d="M56.64 384.45L176.99 384.45L176.99 377.66L56.64 377.66Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M615.93 154.66 L481.42 154.66 M615.93 154.66"/>
+</g>
+<g id="grobject.WRSYMB_8" apsname="3448-3261-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M615.93 154.66 L481.42 154.66 M615.93 154.66"/>
+<path  d="M56.64 398.6L176.99 398.6L176.99 391.81L56.64 391.81Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M835.41 225.41 L771.69 225.41 M835.41 225.41"/>
+</g>
+<g id="grobject.WRSYMB_9" apsname="3448-3259-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M835.41 225.41 L771.69 225.41 M835.41 225.41"/>
+<path  d="M205.31 398.6L453.1 398.6L453.1 391.81L205.31 391.81Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M757.53 232.48 L679.65 232.48 M757.53 232.48"/>
+</g>
+<g id="grobject.WRSYMB_10" apsname="3448-0066-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M757.53 232.48 L679.65 232.48 M757.53 232.48"/>
+<path  d="M453.1 349.36L336.14 349.36L336.14 242.95L368.14 242.95L368.14 236.16L329.35 236.16L329.35 356.15L453.1 356.15Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M615.93 232.48 L573.46 232.48 M615.93 232.48"/>
+</g>
+<g id="grobject.WRSYMB_11" apsname="3448-2509-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M615.93 232.48 L573.46 232.48 M615.93 232.48"/>
+<path  d="M396.46 87.31L453.1 87.31L453.1 80.52L396.46 80.52Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M559.3 225.41 L481.42 225.41 M559.3 225.41"/>
+</g>
+<g id="grobject.WRSYMB_12" apsname="3448-2511-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M559.3 225.41 L481.42 225.41 M559.3 225.41"/>
+<path  d="M453.1 236.16L396.46 236.16L396.46 242.95L453.1 242.95Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M559.3 239.56 L481.42 239.56 M559.3 239.56"/>
+</g>
+<g id="grobject.WRSYMB_13" apsname="3448-2510-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M559.3 239.56 L481.42 239.56 M559.3 239.56"/>
+<path  d="M453.1 222.01L336.14 222.01L336.14 158.06L453.1 158.06L453.1 151.27L329.35 151.27L329.35 228.8L453.1 228.8Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M835.41 310.31 L481.42 310.31 M835.41 310.31"/>
+</g>
+<g id="grobject.WRSYMB_14" apsname="3448-2512-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M835.41 310.31 L481.42 310.31 M835.41 310.31"/>
+<path  d="M481.42 87.31L835.41 87.31L835.41 80.52L481.42 80.52Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M481.42 352.75 L835.41 352.75 M481.42 352.75"/>
+</g>
+<g id="grobject.WRSYMB_15" apsname="3448-2513-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M481.42 352.75 L835.41 352.75 M481.42 352.75"/>
+<path  d="M615.93 151.27L481.42 151.27L481.42 158.06L615.93 158.06Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M481.42 373.98 L835.41 373.98 M481.42 373.98"/>
+</g>
+<g id="grobject.WRSYMB_16" apsname="3448-2514-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M481.42 373.98 L835.41 373.98 M481.42 373.98"/>
+<path  d="M559.3 222.01L481.42 222.01L481.42 228.8L559.3 228.8Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M481.42 395.2 L835.41 395.2 M481.42 395.2"/>
+</g>
+<g id="grobject.WRSYMB_17" apsname="3448-2515-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M481.42 395.2 L835.41 395.2 M481.42 395.2"/>
+<path  d="M559.3 236.16L481.42 236.16L481.42 242.95L559.3 242.95Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M56.64 395.2 L176.99 395.2 M56.64 395.2"/>
+</g>
+<g id="grobject.WRSYMB_18" apsname="3448-2560-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M56.64 395.2 L176.99 395.2 M56.64 395.2"/>
+<path  d="M835.41 306.91L481.42 306.91L481.42 313.7L835.41 313.7Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M56.64 381.05 L176.99 381.05 M56.64 381.05"/>
+</g>
+<g id="grobject.WRSYMB_19" apsname="3448-3307-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M56.64 381.05 L176.99 381.05 M56.64 381.05"/>
+<path  d="M481.42 356.15L835.41 356.15L835.41 349.36L481.42 349.36Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M205.31 395.2 L453.1 395.2 M205.31 395.2"/>
+</g>
+<g id="grobject.WRSYMB_20" apsname="3448-3308-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M205.31 395.2 L453.1 395.2 M205.31 395.2"/>
+<path  d="M481.42 377.66L835.41 377.66L835.41 370.3L481.42 370.3Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M127.43 310.31 L453.1 310.31 M127.43 310.31"/>
+</g>
+<g id="grobject.WRSYMB_21" apsname="3448-3309-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M127.43 310.31 L453.1 310.31 M127.43 310.31"/>
+<path  d="M481.42 398.6L835.41 398.6L835.41 391.81L481.42 391.81Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M453.1 225.41 L332.75 225.41 M453.1 225.41"/>
+</g>
+<g id="grobject.WRSYMB_22" apsname="3448-2516-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M453.1 225.41 L332.75 225.41 M453.1 225.41"/>
+<path  d="M615.93 228.8L573.46 228.8L573.46 236.16L615.93 236.16Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M332.75 225.41 L332.75 154.66 M332.75 225.41"/>
+</g>
+<g id="grobject.WRSYMB_23" apsname="3448-0190-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M332.75 225.41 L332.75 154.66 M332.75 225.41"/>
+<path  d="M757.53 151.27L679.65 151.27L679.65 158.06L757.53 158.06Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M332.75 154.66 L453.1 154.66 M332.75 154.66"/>
+</g>
+<g id="grobject.WRSYMB_24" apsname="3448-2517-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M332.75 154.66 L453.1 154.66 M332.75 154.66"/>
+<path  d="M757.53 228.8L679.65 228.8L679.65 236.16L757.53 236.16Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M396.46 83.92 L453.1 83.92 M396.46 83.92"/>
+</g>
+<g id="grobject.WRSYMB_25" apsname="3448-2518-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M396.46 83.92 L453.1 83.92 M396.46 83.92"/>
+<path  d="M835.41 158.06L771.69 158.06L771.69 165.42L835.41 165.42Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M453.1 239.56 L396.46 239.56 M453.1 239.56"/>
+</g>
+<g id="grobject.WRSYMB_26" apsname="3448-2519-">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M453.1 239.56 L396.46 239.56 M453.1 239.56"/>
+<path  d="M835.41 222.01L771.69 222.01L771.69 228.8L835.41 228.8Z
+"  fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#009900" stroke-width="0.51" d=" M453.1 352.75 L332.75 352.75 M453.1 352.75"/>
+<path  stroke="#009900" stroke-width="0.51" d=" M332.75 352.75 L332.75 239.56 M332.75 352.75"/>
+<path  stroke="#009900" stroke-width="0.51" d=" M332.75 239.56 L368.14 239.56 M332.75 239.56"/>
+<path  stroke="#009900" stroke-width="0.51" d=" M127.43 112.21 L318.59 112.21 M127.43 112.21"/>
+<path  stroke="#009900" stroke-width="0.51" d=" M318.59 112.21 L318.59 381.05 M318.59 112.21"/>
+<path  stroke="#009900" stroke-width="0.51" d=" M318.59 381.05 L205.31 381.05 M318.59 381.05"/>
+<path  stroke="#009900" stroke-width="0.51" d=" M127.43 98.06 L325.67 98.06 M127.43 98.06"/>
+<path  stroke="#009900" stroke-width="0.51" d=" M325.67 98.06 L325.67 373.98 M325.67 98.06"/>
+<path  stroke="#009900" stroke-width="0.51" d=" M325.67 373.98 L453.1 373.98 M325.67 373.98"/>
+<path  stroke="#009900" stroke-width="0.51" d=" M127.43 83.92 L368.14 83.92 M127.43 83.92"/>
+<path  stroke="#009900" stroke-width="0.51" d=" M56.64 388.13 L63.72 388.13 M56.64 388.13"/>
+<path  stroke="#009900" stroke-width="0.51" d=" M771.69 239.56 L778.77 239.56 M771.69 239.56"/>
+<path  stroke="#009900" stroke-width="0.51" d=" M771.69 168.81 L778.77 168.81 M771.69 168.81"/>
+<path  stroke="#FFFFFF" stroke-width="0.991" d="M63.72 388.13l4.81 0M63.72 388.13"/>
+<path  stroke="#000000" stroke-width="0.51" d="M169.91 289.08l3.68 0M169.91 289.08"/>
+<path  stroke="#000000" stroke-width="0.51" d="M169.91 292.19l0 -3.11M169.91 292.19"/>
+<path  fill="#000000" stroke="#000000" stroke-width="0.51" d="M169.91 291.91l-1.42 0 1.42 4.24 Z"/>
+<path  stroke="#000000" stroke-width="0.51" d="M169.91 310.31l0 -3.96M169.91 310.31"/>
+<path  fill="#000000" stroke="#000000" stroke-width="0.51" d="M169.91 306.06l-1.42 0 1.42 4.24 Z"/>
+<path  stroke="#FFFFFF" stroke-width="0.991" d="M778.77 239.56l4.81 0M778.77 239.56"/>
+<path  stroke="#FFFFFF" stroke-width="0.991" d="M778.77 168.81l4.81 0M778.77 168.81"/>
+<path  stroke="#000000" stroke-width="0.51" d="M28.32 256.54l0 -45.28M28.32 256.54"/>
+<path  stroke="#000000" stroke-width="0.51" d="M28.32 211.26l155.75 0M28.32 211.26"/>
+<path  stroke="#000000" stroke-width="0.51" d="M184.07 211.26l0 56.6M184.07 211.26"/>
+<path  stroke="#000000" stroke-width="0.51" d="M184.07 267.86l-155.75 0M184.07 267.86"/>
+<path  stroke="#000000" stroke-width="0.51" d="M28.32 267.86l0 -5.66M28.32 267.86"/>
+<path  stroke="#000000" stroke-width="0.51" d="M28.32 262.2l-2.83 -1.41M28.32 262.2"/>
+<path  stroke="#000000" stroke-width="0.51" d="M31.15 257.95l-5.66 2.83M31.15 257.95"/>
+<path  stroke="#000000" stroke-width="0.51" d="M31.15 257.95l-2.83 -1.41M31.15 257.95"/>
+<path  stroke="#000000" stroke-width="0.51" d="M28.32 405.11l0 -45.28M28.32 405.11"/>
+<path  stroke="#000000" stroke-width="0.51" d="M28.32 359.83l155.75 0M28.32 359.83"/>
+<path  stroke="#000000" stroke-width="0.51" d="M184.07 359.83l0 56.6M184.07 359.83"/>
+<path  stroke="#000000" stroke-width="0.51" d="M184.07 416.43l-155.75 0M184.07 416.43"/>
+<path  stroke="#000000" stroke-width="0.51" d="M28.32 416.43l0 -5.66M28.32 416.43"/>
+<path  stroke="#000000" stroke-width="0.51" d="M28.32 410.77l-2.83 -1.41M28.32 410.77"/>
+<path  stroke="#000000" stroke-width="0.51" d="M31.15 406.52l-5.66 2.83M31.15 406.52"/>
+<path  stroke="#000000" stroke-width="0.51" d="M31.15 406.52l-2.83 -1.41M31.15 406.52"/>
+</g>
+<g id="grobject.CNCTSYMB_1" apsname="120-VG----">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d=" M42.48 225.41 L56.64 225.41 M56.64 225.41 L56.64 239.56 M56.64 239.56 L42.48 239.56 M42.48 239.56 L42.48 225.41 M42.48 225.41"/>
+<circle fill="none" stroke="#000000" stroke-width="0.51" cx="49.56" cy="241.26" r="1.42"/>
+<pattern id="Hatch3000000" patternUnits="userSpaceOnUse" width="5" height="5" stroke-width=".5">
+<line x1="0" y1="5" x2="5" y2="0" stroke="#000000"/>
+</pattern>
+
+<path  fill="url(#Hatch3000000)" stroke="#000000" stroke-width="0.51" d="M43.89 242.67l0 .85 11.33 0 0 -.85 Z"/>
+<path  fill="url(#Hatch3000000)" stroke="#000000" stroke-width="0.51" d="M46.16 245.5l0 .85 6.8 0 0 -.85 Z"/>
+<path  fill="url(#Hatch3000000)" stroke="#000000" stroke-width="0.51" d="M47.29 248.33l0 .85 4.53 0 0 -.85 Z"/>
+<rect x="42.48" y="225.41" width="14.16" height="23.77" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.FINSYMB_1" apsname="404-VM---">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d=" M42.48 282.01 L106.2 282.01 M106.2 282.01 L106.2 324.45 M106.2 324.45 L42.48 324.45 M42.48 324.45 L42.48 282.01 M42.48 282.01"/>
+<rect x="42.48" y="282.01" width="63.72" height="42.45" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_2" apsname="830-VT--47--">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d=" M42.48 366.9 L56.64 366.9 M56.64 366.9 L56.64 402.28 M56.64 402.28 L42.48 402.28 M42.48 402.28 L42.48 366.9 M42.48 366.9"/>
+<rect x="42.48" y="366.90" width="14.16" height="35.37" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.FINSYMB_2" apsname="2-VM---">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d=" M42.48 69.77 L106.2 69.77 M106.2 69.77 L106.2 126.36 M106.2 126.36 L42.48 126.36 M42.48 126.36 L42.48 69.77 M42.48 69.77"/>
+<rect x="42.48" y="69.77" width="63.72" height="56.60" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_3" apsname="404-VM--A--">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d=" M106.2 317.38 L116.39 317.38 M116.39 317.38 L117.52 314.55 M117.52 314.55 L120.36 320.21 M120.36 320.21 L121.49 317.38 M121.49 317.38 L127.43 317.38 M106.2 317.38"/>
+<path  stroke="#000000" stroke-width="0.51" d="M106.2 317.38l0 -28.3M106.2 317.38"/>
+<path  fill="none" stroke="#000000" stroke-width="0.51" d="M124.04 289.08A4 4,0,0,1,127.43 292.48"/>
+<path  stroke="#000000" stroke-width="0.51" d="M127.43 292.48l0 24.9M127.43 292.48"/>
+<path  stroke="#000000" stroke-width="0.51" d="M127.43 317.38l-5.95 0M127.43 317.38"/>
+<path  stroke="#000000" stroke-width="0.51" d="M121.49 317.38l-1.13 2.83M121.49 317.38"/>
+<path  stroke="#000000" stroke-width="0.51" d="M120.36 320.21l-2.83 -5.66M120.36 320.21"/>
+<path  stroke="#000000" stroke-width="0.51" d="M117.52 314.55l-1.13 2.83M117.52 314.55"/>
+<path  stroke="#000000" stroke-width="0.51" d="M116.39 317.38l-10.19 0M116.39 317.38"/>
+<path  stroke="#000000" stroke-width="0.51" d="M106.2 317.38l0 -28.3M106.2 317.38"/>
+<path  stroke="#000000" stroke-width="0.51" d="M106.2 289.08l17.84 0M106.2 289.08"/>
+<rect x="106.20" y="289.08" width="21.24" height="31.13" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_4" apsname="2-VM--B--">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d=" M106.2 119.29 L116.39 119.29 M116.39 119.29 L117.52 116.46 M117.52 116.46 L120.36 122.12 M120.36 122.12 L121.49 119.29 M121.49 119.29 L127.43 119.29 M106.2 119.29"/>
+<path  stroke="#000000" stroke-width="0.51" d="M106.2 119.29l0 -42.45M106.2 119.29"/>
+<path  fill="none" stroke="#000000" stroke-width="0.51" d="M124.04 76.84A4 4,0,0,1,127.43 80.24"/>
+<path  stroke="#000000" stroke-width="0.51" d="M127.43 80.24l0 39.05M127.43 80.24"/>
+<path  stroke="#000000" stroke-width="0.51" d="M127.43 119.29l-5.95 0M127.43 119.29"/>
+<path  stroke="#000000" stroke-width="0.51" d="M121.49 119.29l-1.13 2.83M121.49 119.29"/>
+<path  stroke="#000000" stroke-width="0.51" d="M120.36 122.12l-2.83 -5.66M120.36 122.12"/>
+<path  stroke="#000000" stroke-width="0.51" d="M117.52 116.46l-1.13 2.83M117.52 116.46"/>
+<path  stroke="#000000" stroke-width="0.51" d="M116.39 119.29l-10.19 0M116.39 119.29"/>
+<path  stroke="#000000" stroke-width="0.51" d="M106.2 119.29l0 -42.45M106.2 119.29"/>
+<path  stroke="#000000" stroke-width="0.51" d="M106.2 76.84l17.84 0M106.2 76.84"/>
+<rect x="106.20" y="76.84" width="21.24" height="45.28" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_5" apsname="10-VC----">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M176.99 225.41l7.08 0M176.99 225.41"/>
+<path  stroke="#000000" stroke-width="0.51" d="M176.99 239.56l0 -14.15M176.99 239.56"/>
+<path  stroke="#000000" stroke-width="0.51" d="M184.07 225.41l0 11.32M184.07 225.41"/>
+<path  stroke="#000000" stroke-width="0.51" d="M176.99 239.56l5.66 0M176.99 239.56"/>
+<path  stroke="#000000" stroke-width="0.51" d="M182.66 239.56l1.42 -2.83M182.66 239.56"/>
+<rect x="176.99" y="225.41" width="7.08" height="14.15" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_6" apsname="835-VC----">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M176.99 373.98l7.08 0M176.99 373.98"/>
+<path  stroke="#000000" stroke-width="0.51" d="M176.99 402.28l0 -28.3M176.99 402.28"/>
+<path  stroke="#000000" stroke-width="0.51" d="M184.07 373.98l0 25.47M184.07 373.98"/>
+<path  stroke="#000000" stroke-width="0.51" d="M176.99 402.28l5.66 0M176.99 402.28"/>
+<path  stroke="#000000" stroke-width="0.51" d="M182.66 402.28l1.42 -2.83M182.66 402.28"/>
+<rect x="176.99" y="373.98" width="7.08" height="28.30" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_7" apsname="10-VC--A--">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M184.07 225.41l0 11.32M184.07 225.41"/>
+<path  stroke="#000000" stroke-width="0.51" d="M184.07 236.73l2.83 5.66M184.07 236.73"/>
+<path  stroke="#000000" stroke-width="0.51" d="M186.9 242.39l1.42 -2.83M186.9 242.39"/>
+<path  stroke="#000000" stroke-width="0.51" d="M188.32 239.56l16.99 0M188.32 239.56"/>
+<path  stroke="#000000" stroke-width="0.51" d="M205.31 239.56l0 -10.75M205.31 239.56"/>
+<path  stroke="#000000" stroke-width="0.51" d="M201.91 225.41l-17.84 0M201.91 225.41"/>
+<path  fill="none" stroke="#000000" stroke-width="0.51" d="M201.91 225.41A4 4,0,0,1,205.31 228.8"/>
+<rect x="184.07" y="225.41" width="21.24" height="16.98" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_8" apsname="835-VC--A--">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M184.07 373.98l0 25.47M184.07 373.98"/>
+<path  stroke="#000000" stroke-width="0.51" d="M184.07 399.45l2.83 5.66M184.07 399.45"/>
+<path  stroke="#000000" stroke-width="0.51" d="M186.9 405.11l1.42 -2.83M186.9 405.11"/>
+<path  stroke="#000000" stroke-width="0.51" d="M188.32 402.28l16.99 0M188.32 402.28"/>
+<path  stroke="#000000" stroke-width="0.51" d="M205.31 402.28l0 -24.9M205.31 402.28"/>
+<path  stroke="#000000" stroke-width="0.51" d="M201.91 373.98l-17.84 0M201.91 373.98"/>
+<path  fill="none" stroke="#000000" stroke-width="0.51" d="M201.91 373.98A4 4,0,0,1,205.31 377.37"/>
+<rect x="184.07" y="373.98" width="21.24" height="31.13" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_9" apsname="51-VC--A--">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M371.54 232.48l17.84 0M371.54 232.48"/>
+<path  stroke="#000000" stroke-width="0.51" d="M389.38 232.48l0 11.32M389.38 232.48"/>
+<path  stroke="#000000" stroke-width="0.51" d="M389.38 243.8l-2.83 5.66M389.38 243.8"/>
+<path  stroke="#000000" stroke-width="0.51" d="M386.55 249.46l-1.42 -2.83M386.55 249.46"/>
+<path  stroke="#000000" stroke-width="0.51" d="M385.14 246.63l-16.99 0M385.14 246.63"/>
+<path  stroke="#000000" stroke-width="0.51" d="M368.14 246.63l0 -10.75M368.14 246.63"/>
+<path  fill="none" stroke="#000000" stroke-width="0.51" d="M371.54 232.48A4 4,0,0,0,368.14 235.88"/>
+<rect x="368.14" y="232.48" width="21.24" height="16.98" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_10" apsname="55-VC--A--">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M371.54 76.84l17.84 0M371.54 76.84"/>
+<path  stroke="#000000" stroke-width="0.51" d="M389.38 76.84l0 11.32M389.38 76.84"/>
+<path  stroke="#000000" stroke-width="0.51" d="M389.38 88.16l-2.83 5.66M389.38 88.16"/>
+<path  stroke="#000000" stroke-width="0.51" d="M386.55 93.82l-1.42 -2.83M386.55 93.82"/>
+<path  stroke="#000000" stroke-width="0.51" d="M385.14 90.99l-16.99 0M385.14 90.99"/>
+<path  stroke="#000000" stroke-width="0.51" d="M368.14 90.99l0 -10.75M368.14 90.99"/>
+<path  fill="none" stroke="#000000" stroke-width="0.51" d="M371.54 76.84A4 4,0,0,0,368.14 80.24"/>
+<rect x="368.14" y="76.84" width="21.24" height="16.98" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_11" apsname="51-VC----">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M389.38 232.48l7.08 0M389.38 232.48"/>
+<path  stroke="#000000" stroke-width="0.51" d="M389.38 243.8l0 -11.32M389.38 243.8"/>
+<path  stroke="#000000" stroke-width="0.51" d="M396.46 232.48l0 14.15M396.46 232.48"/>
+<path  stroke="#000000" stroke-width="0.51" d="M390.8 246.63l5.66 0M390.8 246.63"/>
+<path  stroke="#000000" stroke-width="0.51" d="M390.8 246.63l-1.42 -2.83M390.8 246.63"/>
+<rect x="389.38" y="232.48" width="7.08" height="14.15" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_12" apsname="55-VC----">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M389.38 76.84l7.08 0M389.38 76.84"/>
+<path  stroke="#000000" stroke-width="0.51" d="M389.38 88.16l0 -11.32M389.38 88.16"/>
+<path  stroke="#000000" stroke-width="0.51" d="M396.46 76.84l0 14.15M396.46 76.84"/>
+<path  stroke="#000000" stroke-width="0.51" d="M390.8 90.99l5.66 0M390.8 90.99"/>
+<path  stroke="#000000" stroke-width="0.51" d="M390.8 90.99l-1.42 -2.83M390.8 90.99"/>
+<rect x="389.38" y="76.84" width="7.08" height="14.15" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_13" apsname="901-VC--A--">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M456.5 76.84l17.84 0M456.5 76.84"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 76.84l0 11.32M474.34 76.84"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 88.16l-2.83 5.66M474.34 88.16"/>
+<path  stroke="#000000" stroke-width="0.51" d="M471.51 93.82l-1.42 -2.83M471.51 93.82"/>
+<path  stroke="#000000" stroke-width="0.51" d="M470.09 90.99l-16.99 0M470.09 90.99"/>
+<path  stroke="#000000" stroke-width="0.51" d="M453.1 90.99l0 -10.75M453.1 90.99"/>
+<path  fill="none" stroke="#000000" stroke-width="0.51" d="M456.5 76.84A4 4,0,0,0,453.1 80.24"/>
+<rect x="453.10" y="76.84" width="21.24" height="16.98" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_14" apsname="911-VC--A--">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M456.5 147.59l17.84 0M456.5 147.59"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 147.59l0 11.32M474.34 147.59"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 158.91l-2.83 5.66M474.34 158.91"/>
+<path  stroke="#000000" stroke-width="0.51" d="M471.51 164.57l-1.42 -2.83M471.51 164.57"/>
+<path  stroke="#000000" stroke-width="0.51" d="M470.09 161.74l-16.99 0M470.09 161.74"/>
+<path  stroke="#000000" stroke-width="0.51" d="M453.1 161.74l0 -10.75M453.1 161.74"/>
+<path  fill="none" stroke="#000000" stroke-width="0.51" d="M456.5 147.59A4 4,0,0,0,453.1 150.98"/>
+<rect x="453.10" y="147.59" width="21.24" height="16.98" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_15" apsname="909-VC--A--">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M456.5 218.33l17.84 0M456.5 218.33"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 218.33l0 25.47M474.34 218.33"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 243.8l-2.83 5.66M474.34 243.8"/>
+<path  stroke="#000000" stroke-width="0.51" d="M471.51 249.46l-1.42 -2.83M471.51 249.46"/>
+<path  stroke="#000000" stroke-width="0.51" d="M470.09 246.63l-16.99 0M470.09 246.63"/>
+<path  stroke="#000000" stroke-width="0.51" d="M453.1 246.63l0 -24.9M453.1 246.63"/>
+<path  fill="none" stroke="#000000" stroke-width="0.51" d="M456.5 218.33A4 4,0,0,0,453.1 221.73"/>
+<rect x="453.10" y="218.33" width="21.24" height="31.13" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_16" apsname="856-VC--A--">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M456.5 303.23l17.84 0M456.5 303.23"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 303.23l0 11.32M474.34 303.23"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 314.55l-2.83 5.66M474.34 314.55"/>
+<path  stroke="#000000" stroke-width="0.51" d="M471.51 320.21l-1.42 -2.83M471.51 320.21"/>
+<path  stroke="#000000" stroke-width="0.51" d="M470.09 317.38l-16.99 0M470.09 317.38"/>
+<path  stroke="#000000" stroke-width="0.51" d="M453.1 317.38l0 -10.75M453.1 317.38"/>
+<path  fill="none" stroke="#000000" stroke-width="0.51" d="M456.5 303.23A4 4,0,0,0,453.1 306.63"/>
+<rect x="453.10" y="303.23" width="21.24" height="16.98" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_17" apsname="901-VC----">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 76.84l7.08 0M474.34 76.84"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 88.16l0 -11.32M474.34 88.16"/>
+<path  stroke="#000000" stroke-width="0.51" d="M481.42 76.84l0 14.15M481.42 76.84"/>
+<path  stroke="#000000" stroke-width="0.51" d="M475.76 90.99l5.66 0M475.76 90.99"/>
+<path  stroke="#000000" stroke-width="0.51" d="M475.76 90.99l-1.42 -2.83M475.76 90.99"/>
+<rect x="474.34" y="76.84" width="7.08" height="14.15" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_18" apsname="911-VC----">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 147.59l7.08 0M474.34 147.59"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 158.91l0 -11.32M474.34 158.91"/>
+<path  stroke="#000000" stroke-width="0.51" d="M481.42 147.59l0 14.15M481.42 147.59"/>
+<path  stroke="#000000" stroke-width="0.51" d="M475.76 161.74l5.66 0M475.76 161.74"/>
+<path  stroke="#000000" stroke-width="0.51" d="M475.76 161.74l-1.42 -2.83M475.76 161.74"/>
+<rect x="474.34" y="147.59" width="7.08" height="14.15" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_19" apsname="909-VC----">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 218.33l7.08 0M474.34 218.33"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 243.8l0 -25.47M474.34 243.8"/>
+<path  stroke="#000000" stroke-width="0.51" d="M481.42 218.33l0 28.3M481.42 218.33"/>
+<path  stroke="#000000" stroke-width="0.51" d="M475.76 246.63l5.66 0M475.76 246.63"/>
+<path  stroke="#000000" stroke-width="0.51" d="M475.76 246.63l-1.42 -2.83M475.76 246.63"/>
+<rect x="474.34" y="218.33" width="7.08" height="28.30" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_20" apsname="856-VC----">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 303.23l7.08 0M474.34 303.23"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 314.55l0 -11.32M474.34 314.55"/>
+<path  stroke="#000000" stroke-width="0.51" d="M481.42 303.23l0 14.15M481.42 303.23"/>
+<path  stroke="#000000" stroke-width="0.51" d="M475.76 317.38l5.66 0M475.76 317.38"/>
+<path  stroke="#000000" stroke-width="0.51" d="M475.76 317.38l-1.42 -2.83M475.76 317.38"/>
+<rect x="474.34" y="303.23" width="7.08" height="14.15" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_21" apsname="859-VC--A--">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M456.5 345.68l17.84 0M456.5 345.68"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 345.68l0 53.77M474.34 345.68"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 399.45l-2.83 5.66M474.34 399.45"/>
+<path  stroke="#000000" stroke-width="0.51" d="M471.51 405.11l-1.42 -2.83M471.51 405.11"/>
+<path  stroke="#000000" stroke-width="0.51" d="M470.09 402.28l-16.99 0M470.09 402.28"/>
+<path  stroke="#000000" stroke-width="0.51" d="M453.1 402.28l0 -53.2M453.1 402.28"/>
+<path  fill="none" stroke="#000000" stroke-width="0.51" d="M456.5 345.68A4 4,0,0,0,453.1 349.07"/>
+<rect x="453.10" y="345.68" width="21.24" height="59.43" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_22" apsname="859-VC----">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 345.68l7.08 0M474.34 345.68"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 399.45l0 -53.77M474.34 399.45"/>
+<path  stroke="#000000" stroke-width="0.51" d="M481.42 345.68l0 56.6M481.42 345.68"/>
+<path  stroke="#000000" stroke-width="0.51" d="M475.76 402.28l5.66 0M475.76 402.28"/>
+<path  stroke="#000000" stroke-width="0.51" d="M475.76 402.28l-1.42 -2.83M475.76 402.28"/>
+<rect x="474.34" y="345.68" width="7.08" height="56.60" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 419.26l0 -130.17M474.34 419.26"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 289.08l467.26 0M474.34 289.08"/>
+<path  stroke="#000000" stroke-width="0.51" d="M941.6 289.08l0 141.49M941.6 289.08"/>
+<path  stroke="#000000" stroke-width="0.51" d="M941.6 430.57l-467.26 0M941.6 430.57"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 430.57l0 -5.66M474.34 430.57"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 424.91l-2.83 -1.41M474.34 424.91"/>
+<path  stroke="#000000" stroke-width="0.51" d="M477.17 420.67l-5.66 2.83M477.17 420.67"/>
+<path  stroke="#000000" stroke-width="0.51" d="M477.17 420.67l-2.83 -1.41M477.17 420.67"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 249.46l0 -45.28M474.34 249.46"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 204.18l530.98 0M474.34 204.18"/>
+<path  stroke="#000000" stroke-width="0.51" d="M1005.32 204.18l0 56.6M1005.32 204.18"/>
+<path  stroke="#000000" stroke-width="0.51" d="M1005.32 260.78l-530.98 0M1005.32 260.78"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 260.78l0 -5.66M474.34 260.78"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 255.12l-2.83 -1.41M474.34 255.12"/>
+<path  stroke="#000000" stroke-width="0.51" d="M477.17 250.88l-5.66 2.83M477.17 250.88"/>
+<path  stroke="#000000" stroke-width="0.51" d="M477.17 250.88l-2.83 -1.41M477.17 250.88"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 178.72l0 -116.02M474.34 178.72"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 62.69l530.98 0M474.34 62.69"/>
+<path  stroke="#000000" stroke-width="0.51" d="M1005.32 62.69l0 127.34M1005.32 62.69"/>
+<path  stroke="#000000" stroke-width="0.51" d="M1005.32 190.04l-530.98 0M1005.32 190.04"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 190.04l0 -5.66M474.34 190.04"/>
+<path  stroke="#000000" stroke-width="0.51" d="M474.34 184.38l-2.83 -1.41M474.34 184.38"/>
+<path  stroke="#000000" stroke-width="0.51" d="M477.17 180.13l-5.66 2.83M477.17 180.13"/>
+<path  stroke="#000000" stroke-width="0.51" d="M477.17 180.13l-2.83 -1.41M477.17 180.13"/>
+</g>
+<g id="grobject.CNCTSYMB_23" apsname="920-VT--12--">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d=" M559.3 211.26 L573.46 211.26 M573.46 211.26 L573.46 246.63 M573.46 246.63 L559.3 246.63 M559.3 246.63 L559.3 211.26 M559.3 211.26"/>
+<rect x="559.30" y="211.26" width="14.16" height="35.37" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.FINSYMB_3" apsname="910-VD---">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d=" M665.49 147.59 L679.65 147.59 M679.65 147.59 L679.65 161.74 M665.49 147.59"/>
+<path  stroke="#000000" stroke-width="0.51" d=" M620.18 161.74 L621.6 158.91 M621.6 158.91 L624.43 164.57 M624.43 164.57 L625.85 161.74 M620.18 161.74"/>
+<path  stroke="#000000" stroke-width="0.51" d=" M669.74 161.74 L671.44 158.91 M671.44 158.91 L673.99 164.57 M673.99 164.57 L675.4 161.74 M669.74 161.74"/>
+<path  stroke="#000000" stroke-width="0.51" d="M615.93 161.74l4.25 0M615.93 161.74"/>
+<path  stroke="#000000" stroke-width="0.51" d="M625.85 161.74l4.25 0M625.85 161.74"/>
+<path  stroke="#000000" stroke-width="0.51" d="M669.74 161.74l-4.25 0M669.74 161.74"/>
+<path  stroke="#000000" stroke-width="0.51" d="M675.4 161.74l4.25 0M675.4 161.74"/>
+<path  stroke="#000000" stroke-width="0.51" d=" M630.09 140.51 L665.49 140.51 M665.49 140.51 L665.49 168.81 M665.49 168.81 L630.09 168.81 M630.09 168.81 L630.09 140.51 M630.09 140.51"/>
+<path  stroke="#000000" stroke-width="0.51" d=" M615.93 161.74 L615.93 147.59 M615.93 147.59 L630.09 147.59 M615.93 161.74"/>
+<rect x="615.93" y="140.51" width="63.72" height="28.30" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.FINSYMB_4" apsname="920-VD---">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d=" M665.49 225.41 L679.65 225.41 M679.65 225.41 L679.65 239.56 M665.49 225.41"/>
+<path  stroke="#000000" stroke-width="0.51" d=" M620.18 239.56 L621.6 236.73 M621.6 236.73 L624.43 242.39 M624.43 242.39 L625.85 239.56 M620.18 239.56"/>
+<path  stroke="#000000" stroke-width="0.51" d=" M669.74 239.56 L671.44 236.73 M671.44 236.73 L673.99 242.39 M673.99 242.39 L675.4 239.56 M669.74 239.56"/>
+<path  stroke="#000000" stroke-width="0.51" d="M615.93 239.56l4.25 0M615.93 239.56"/>
+<path  stroke="#000000" stroke-width="0.51" d="M625.85 239.56l4.25 0M625.85 239.56"/>
+<path  stroke="#000000" stroke-width="0.51" d="M669.74 239.56l-4.25 0M669.74 239.56"/>
+<path  stroke="#000000" stroke-width="0.51" d="M675.4 239.56l4.25 0M675.4 239.56"/>
+<path  stroke="#000000" stroke-width="0.51" d=" M630.09 218.33 L665.49 218.33 M665.49 218.33 L665.49 246.63 M665.49 246.63 L630.09 246.63 M630.09 246.63 L630.09 218.33 M630.09 218.33"/>
+<path  stroke="#000000" stroke-width="0.51" d=" M615.93 239.56 L615.93 225.41 M615.93 225.41 L630.09 225.41 M615.93 239.56"/>
+<rect x="615.93" y="218.33" width="63.72" height="28.30" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  fill="#000000" stroke="#000000" stroke-width="0.51" d="M651.33 158.06l0 -6.79 -1.42 0 0 6.79 Z"/>
+<path  fill="#000000" stroke="#000000" stroke-width="0.51" d="M649.92 154.66l-5.66 3.4 0 -6.79 Z"/>
+<path  stroke="#000000" stroke-width="0.51" d="M665.49 154.66l-35.4 0M665.49 154.66"/>
+<path  fill="#000000" stroke="#000000" stroke-width="0.51" d="M651.33 236.16l0 -7.36 -1.42 0 0 7.36 Z"/>
+<path  fill="#000000" stroke="#000000" stroke-width="0.51" d="M649.92 232.48l-5.66 3.68 0 -7.36 Z"/>
+<path  stroke="#000000" stroke-width="0.51" d="M665.49 232.48l-35.4 0M665.49 232.48"/>
+</g>
+<g id="grobject.CNCTSYMB_24" apsname="910-VT--7--">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d=" M757.53 140.51 L771.69 140.51 M771.69 140.51 L771.69 175.89 M771.69 175.89 L757.53 175.89 M757.53 175.89 L757.53 140.51 M757.53 140.51"/>
+<rect x="757.53" y="140.51" width="14.16" height="35.37" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_25" apsname="920-VT--12--">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d=" M757.53 211.26 L771.69 211.26 M771.69 211.26 L771.69 246.63 M771.69 246.63 L757.53 246.63 M757.53 246.63 L757.53 211.26 M757.53 211.26"/>
+<rect x="757.53" y="211.26" width="14.16" height="35.37" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_26" apsname="1-SG--A--E">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M856.64 303.23l-21.24 0M856.64 303.23"/>
+<path  stroke="#000000" stroke-width="0.51" d=" M856.64 317.38 L846.73 317.38 M846.73 317.38 L845.32 314.55 M845.32 314.55 L842.49 320.21 M842.49 320.21 L841.35 317.38 M841.35 317.38 L835.41 317.38 M856.64 317.38"/>
+<path  stroke="#000000" stroke-width="0.51" d="M835.41 303.23l0 11.32M835.41 303.23"/>
+<path  stroke="#000000" stroke-width="0.51" d="M835.41 314.55l0 2.83M835.41 314.55"/>
+<path  stroke="#000000" stroke-width="0.51" d="M856.64 303.23l0 11.32M856.64 303.23"/>
+<path  stroke="#000000" stroke-width="0.51" d="M856.64 314.55l0 2.83M856.64 314.55"/>
+<rect x="835.41" y="303.23" width="21.24" height="16.98" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_27" apsname="1-SG--A--D">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M856.64 345.68l-21.24 0M856.64 345.68"/>
+<path  stroke="#000000" stroke-width="0.51" d=" M856.64 402.28 L846.73 402.28 M846.73 402.28 L845.32 399.45 M845.32 399.45 L842.49 405.11 M842.49 405.11 L841.35 402.28 M841.35 402.28 L835.41 402.28 M856.64 402.28"/>
+<path  stroke="#000000" stroke-width="0.51" d="M835.41 345.68l0 53.77M835.41 345.68"/>
+<path  stroke="#000000" stroke-width="0.51" d="M835.41 399.45l0 2.83M835.41 399.45"/>
+<path  stroke="#000000" stroke-width="0.51" d="M856.64 345.68l0 53.77M856.64 345.68"/>
+<path  stroke="#000000" stroke-width="0.51" d="M856.64 399.45l0 2.83M856.64 399.45"/>
+<rect x="835.41" y="345.68" width="21.24" height="59.43" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_28" apsname="1-UA-2-A--A">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M856.64 218.33l-21.24 0M856.64 218.33"/>
+<path  stroke="#000000" stroke-width="0.51" d=" M856.64 232.48 L846.73 232.48 M846.73 232.48 L845.32 229.65 M845.32 229.65 L842.49 235.31 M842.49 235.31 L841.35 232.48 M841.35 232.48 L835.41 232.48 M856.64 232.48"/>
+<path  stroke="#000000" stroke-width="0.51" d="M835.41 218.33l0 11.32M835.41 218.33"/>
+<path  stroke="#000000" stroke-width="0.51" d="M835.41 229.65l0 2.83M835.41 229.65"/>
+<path  stroke="#000000" stroke-width="0.51" d="M856.64 218.33l0 11.32M856.64 218.33"/>
+<path  stroke="#000000" stroke-width="0.51" d="M856.64 229.65l0 2.83M856.64 229.65"/>
+<rect x="835.41" y="218.33" width="21.24" height="16.98" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_29" apsname="1-UA-1-A--E">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M856.64 76.84l-21.24 0M856.64 76.84"/>
+<path  stroke="#000000" stroke-width="0.51" d=" M856.64 90.99 L846.73 90.99 M846.73 90.99 L845.32 88.16 M845.32 88.16 L842.49 93.82 M842.49 93.82 L841.35 90.99 M841.35 90.99 L835.41 90.99 M856.64 90.99"/>
+<path  stroke="#000000" stroke-width="0.51" d="M835.41 76.84l0 11.32M835.41 76.84"/>
+<path  stroke="#000000" stroke-width="0.51" d="M835.41 88.16l0 2.83M835.41 88.16"/>
+<path  stroke="#000000" stroke-width="0.51" d="M856.64 76.84l0 11.32M856.64 76.84"/>
+<path  stroke="#000000" stroke-width="0.51" d="M856.64 88.16l0 2.83M856.64 88.16"/>
+<rect x="835.41" y="76.84" width="21.24" height="16.98" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTSYMB_30" apsname="1-UA-1-A--B">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d="M856.64 154.66l-21.24 0M856.64 154.66"/>
+<path  stroke="#000000" stroke-width="0.51" d=" M856.64 168.81 L846.73 168.81 M846.73 168.81 L845.32 165.98 M845.32 165.98 L842.49 171.64 M842.49 171.64 L841.35 168.81 M841.35 168.81 L835.41 168.81 M856.64 168.81"/>
+<path  stroke="#000000" stroke-width="0.51" d="M835.41 154.66l0 11.32M835.41 154.66"/>
+<path  stroke="#000000" stroke-width="0.51" d="M835.41 165.98l0 2.83M835.41 165.98"/>
+<path  stroke="#000000" stroke-width="0.51" d="M856.64 154.66l0 11.32M856.64 154.66"/>
+<path  stroke="#000000" stroke-width="0.51" d="M856.64 165.98l0 2.83M856.64 165.98"/>
+<rect x="835.41" y="154.66" width="21.24" height="16.98" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.FINSYMB_5" apsname="1-SG---">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d=" M856.64 296.16 L920.36 296.16 M920.36 296.16 L920.36 409.35 M920.36 409.35 L856.64 409.35 M856.64 409.35 L856.64 296.16 M856.64 296.16"/>
+<rect x="856.64" y="296.16" width="63.72" height="113.19" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.FINSYMB_6" apsname="1-UA-2--">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d=" M856.64 211.26 L920.36 211.26 M920.36 211.26 L920.36 239.56 M920.36 239.56 L856.64 239.56 M856.64 239.56 L856.64 211.26 M856.64 211.26"/>
+<rect x="856.64" y="211.26" width="63.72" height="28.30" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.FINSYMB_7" apsname="1-UA-1--">
+<g clip-path="url(#cp450225149)">
+<path  stroke="#000000" stroke-width="0.51" d=" M856.64 69.77 L920.36 69.77 M920.36 69.77 L920.36 175.89 M920.36 175.89 L856.64 175.89 M856.64 175.89 L856.64 69.77 M856.64 69.77"/>
+<rect x="856.64" y="69.77" width="63.72" height="106.12" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CR_1" apsname="34-48-11">
+<g clip-path="url(#cp450225149)">
+<path  fill="#FFFFFF" d="M62.3 393.22l26.05 0 0 -7.92 -26.05 0 Z"/>
+<g transform="translate(63.72,391.81)">
+<text x="0" y="0" textLength="23.22" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">34-48-11</text>
+</g>
+
+<rect x="63.72" y="386.71" width="23.22" height="5.09" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  fill="#FFFFFF" d="M140.74 87.88l15.86 0 0 -7.64 -15.86 0 Z"/>
+<g transform="translate(142.30,86.46)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">0065</text>
+</g>
+
+<path  fill="#FFFFFF" d="M140.74 102.03l15.86 0 0 -7.64 -15.86 0 Z"/>
+<g transform="translate(142.30,100.61)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">0064</text>
+</g>
+
+<path  fill="#FFFFFF" d="M140.74 116.18l15.86 0 0 -7.64 -15.86 0 Z"/>
+<g transform="translate(142.30,114.76)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">0063</text>
+</g>
+
+<path  fill="#FFFFFF" d="M140.74 236.45l15.86 0 0 -7.64 -15.86 0 Z"/>
+<g transform="translate(142.30,235.03)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">3257</text>
+</g>
+
+<path  fill="#FFFFFF" d="M140.74 300.12l15.86 0 0 -7.64 -15.86 0 Z"/>
+<g transform="translate(142.30,298.70)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">0070</text>
+</g>
+
+<path  fill="#FFFFFF" d="M140.74 314.27l15.86 0 0 -7.64 -15.86 0 Z"/>
+<g transform="translate(142.30,312.85)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">0068</text>
+</g>
+
+<path  fill="#FFFFFF" d="M140.74 385.01l15.86 0 0 -7.64 -15.86 0 Z"/>
+<g transform="translate(142.30,383.60)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">3260</text>
+</g>
+
+<path  fill="#FFFFFF" d="M140.74 399.16l15.86 0 0 -7.64 -15.86 0 Z"/>
+<g transform="translate(142.30,397.75)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">3261</text>
+</g>
+
+<g transform="translate(176.99,291.63)">
+<text x="0" y="0" textLength="7.93" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">2M</text>
+</g>
+
+<path  fill="#FFFFFF" d="M342.66 399.16l15.58 0 0 -7.64 -15.58 0 Z"/>
+<g transform="translate(343.93,397.75)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">3259</text>
+</g>
+
+<path  fill="#FFFFFF" d="M342.66 243.52l15.58 0 0 -7.64 -15.58 0 Z"/>
+<g transform="translate(343.93,242.11)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">0066</text>
+</g>
+
+<path  fill="#FFFFFF" d="M416.85 87.88l15.86 0 0 -7.64 -15.86 0 Z"/>
+<g transform="translate(418.41,86.46)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">2509</text>
+</g>
+
+<path  fill="#FFFFFF" d="M416.85 243.52l15.86 0 0 -7.64 -15.86 0 Z"/>
+<g transform="translate(418.41,242.11)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">2511</text>
+</g>
+
+<path  fill="#FFFFFF" d="M416.85 158.62l15.86 0 0 -7.64 -15.86 0 Z"/>
+<g transform="translate(418.41,157.21)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">2510</text>
+</g>
+
+<path  fill="#FFFFFF" d="M508.89 87.88l15.86 0 0 -7.64 -15.86 0 Z"/>
+<g transform="translate(510.45,86.46)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">2512</text>
+</g>
+
+<path  fill="#FFFFFF" d="M508.89 158.62l15.86 0 0 -7.64 -15.86 0 Z"/>
+<g transform="translate(510.45,157.21)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">2513</text>
+</g>
+
+<path  fill="#FFFFFF" d="M508.89 229.37l15.86 0 0 -7.64 -15.86 0 Z"/>
+<g transform="translate(510.45,227.96)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">2514</text>
+</g>
+
+<path  fill="#FFFFFF" d="M508.89 243.52l15.86 0 0 -7.64 -15.86 0 Z"/>
+<g transform="translate(510.45,242.11)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">2515</text>
+</g>
+
+<path  fill="#FFFFFF" d="M508.89 314.27l15.86 0 0 -7.64 -15.86 0 Z"/>
+<g transform="translate(510.45,312.85)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">2560</text>
+</g>
+
+<path  fill="#FFFFFF" d="M508.89 356.71l15.86 0 0 -7.64 -15.86 0 Z"/>
+<g transform="translate(510.45,355.30)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">3307</text>
+</g>
+
+<path  fill="#FFFFFF" d="M508.89 377.94l15.86 0 0 -7.64 -15.86 0 Z"/>
+<g transform="translate(510.45,376.52)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">3308</text>
+</g>
+
+<path  fill="#FFFFFF" d="M508.89 399.16l15.86 0 0 -7.64 -15.86 0 Z"/>
+<g transform="translate(510.45,397.75)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">3309</text>
+</g>
+
+<path  fill="#FFFFFF" d="M586.77 236.45l15.86 0 0 -7.64 -15.86 0 Z"/>
+<g transform="translate(588.32,235.03)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">2516</text>
+</g>
+
+<path  fill="#FFFFFF" d="M710.8 158.62l15.58 0 0 -7.64 -15.58 0 Z"/>
+<g transform="translate(712.08,157.21)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">0190</text>
+</g>
+
+<path  fill="#FFFFFF" d="M710.8 236.45l15.58 0 0 -7.64 -15.58 0 Z"/>
+<g transform="translate(712.08,235.03)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">2517</text>
+</g>
+
+</g>
+<g id="grobject.CR_2" apsname="27-36-03">
+<g clip-path="url(#cp450225149)">
+<path  fill="#FFFFFF" d="M777.35 244.65l26.05 0 0 -7.92 -26.05 0 Z"/>
+<g transform="translate(778.77,242.95)">
+<text x="0" y="0" textLength="23.22" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">27-36-03</text>
+</g>
+
+<rect x="778.77" y="238.14" width="23.22" height="4.81" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CR_3" apsname="27-36-03">
+<g clip-path="url(#cp450225149)">
+<path  fill="#FFFFFF" d="M777.35 173.91l26.05 0 0 -7.92 -26.05 0 Z"/>
+<g transform="translate(778.77,172.21)">
+<text x="0" y="0" textLength="23.22" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">27-36-03</text>
+</g>
+
+<rect x="778.77" y="167.40" width="23.22" height="4.81" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<path  fill="#FFFFFF" d="M795.76 165.7l15.58 0 0 -7.64 -15.58 0 Z"/>
+<g transform="translate(797.03,164.28)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">2518</text>
+</g>
+
+<path  fill="#FFFFFF" d="M795.76 229.37l15.58 0 0 -7.64 -15.58 0 Z"/>
+<g transform="translate(797.03,227.96)">
+<text x="0" y="0" textLength="12.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">2519</text>
+</g>
+
+<g transform="translate(28.32,274.93)">
+<text x="0" y="0" textLength="14.44" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">10VU</text>
+</g>
+
+<g transform="translate(60.32,274.93)">
+<text x="0" y="0" textLength="43.04" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">JUNCTION BOX</text>
+</g>
+
+<g transform="translate(28.32,423.50)">
+<text x="0" y="0" textLength="14.44" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">83VU</text>
+</g>
+
+<g transform="translate(60.32,423.50)">
+<text x="0" y="0" textLength="18.69" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">SHELF</text>
+</g>
+
+<g transform="translate(64.28,244.09)">
+<text x="0" y="0" textLength="11.61" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">DC2</text>
+</g>
+
+</g>
+<g id="grobject.CNCTREF_1" apsname="120-VG----">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(42.48,258.24)">
+<text x="0" y="0" textLength="18.12" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">120VG</text>
+</g>
+
+<rect x="42.48" y="252.01" width="18.12" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.FINREF_1" apsname="404-VM---">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(42.48,331.53)">
+<text x="0" y="0" textLength="18.41" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">404VM</text>
+</g>
+
+<rect x="42.48" y="325.30" width="18.41" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<g transform="translate(42.48,338.60)">
+<text x="0" y="0" textLength="58.05" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">ANTISKID/LDG GEAR</text>
+</g>
+
+<g transform="translate(74.48,345.68)">
+<text x="0" y="0" textLength="105.35" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">UPPER CENTER INSTRUMENT PANEL</text>
+</g>
+
+<g transform="translate(42.48,345.68)">
+<text x="0" y="0" textLength="11.33" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">4VU</text>
+</g>
+
+<g transform="translate(74.48,331.53)">
+<text x="0" y="0" textLength="87.79" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">INTEGRATED CONTROL PANEL</text>
+</g>
+
+</g>
+<g id="grobject.CNCTREF_2" apsname="830-VT--47--">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(46.58,374.26)">
+<text x="0" y="0" textLength="6.51" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">47</text>
+</g>
+
+<rect x="46.73" y="368.03" width="6.51" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.FINREF_2" apsname="830-VT---">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(42.48,409.35)">
+<text x="0" y="0" textLength="21.81" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">830VT &#160; </text>
+</g>
+
+<rect x="42.48" y="403.12" width="21.81" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.FINREF_3" apsname="2-VM---">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(42.48,133.44)">
+<text x="0" y="0" textLength="11.89" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">2VM</text>
+</g>
+
+<rect x="42.48" y="127.21" width="11.89" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<g transform="translate(42.48,140.51)">
+<text x="0" y="0" textLength="47.01" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">LH INSTRUMENT</text>
+</g>
+
+<g transform="translate(74.48,133.44)">
+<text x="0" y="0" textLength="87.79" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">INTEGRATED CONTROL PANEL</text>
+</g>
+
+<g transform="translate(47.58,398.03)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">Y</text>
+</g>
+
+<g transform="translate(47.58,383.88)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">P</text>
+</g>
+
+<g transform="translate(48.57,390.96)">
+<text x="0" y="0" textLength="1.98" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">-</text>
+</g>
+
+</g>
+<g id="grobject.CNCTREF_3" apsname="404-VM--A--">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(113.84,287.38)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">A</text>
+</g>
+
+<rect x="113.84" y="281.16" width="3.96" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<g transform="translate(115.26,298.99)">
+<text x="0" y="0" textLength="3.40" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">T</text>
+</g>
+
+<g transform="translate(114.83,313.13)">
+<text x="0" y="0" textLength="4.25" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">U</text>
+</g>
+
+<g transform="translate(114.12,115.04)">
+<text x="0" y="0" textLength="5.66" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">-Y</text>
+</g>
+
+<g transform="translate(114.12,100.89)">
+<text x="0" y="0" textLength="5.66" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">-X</text>
+</g>
+
+<g transform="translate(113.28,86.75)">
+<text x="0" y="0" textLength="7.36" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">-W</text>
+</g>
+
+</g>
+<g id="grobject.CNCTREF_4" apsname="2-VM--B--">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(113.84,75.14)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">B</text>
+</g>
+
+<rect x="113.84" y="68.92" width="3.96" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_5" apsname="10-VC----">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(165.95,246.63)">
+<text x="0" y="0" textLength="14.44" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">10VC</text>
+</g>
+
+<rect x="165.95" y="240.41" width="14.44" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_6" apsname="835-VC----">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(162.83,409.35)">
+<text x="0" y="0" textLength="17.56" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">835VC</text>
+</g>
+
+<rect x="162.83" y="403.12" width="17.56" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<g transform="translate(191.29,235.31)">
+<text x="0" y="0" textLength="6.51" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">30</text>
+</g>
+
+<g transform="translate(191.29,398.03)">
+<text x="0" y="0" textLength="6.51" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">44</text>
+</g>
+
+<g transform="translate(191.29,383.88)">
+<text x="0" y="0" textLength="6.51" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">43</text>
+</g>
+
+</g>
+<g id="grobject.CNCTREF_7" apsname="10-VC--A--">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(192.57,246.63)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">A</text>
+</g>
+
+<rect x="192.57" y="240.41" width="3.96" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_8" apsname="835-VC--A--">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(192.57,409.35)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">A</text>
+</g>
+
+<rect x="192.57" y="403.12" width="3.96" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_9" apsname="51-VC--A--">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(376.64,253.71)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">A</text>
+</g>
+
+<rect x="376.64" y="247.48" width="3.96" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_10" apsname="55-VC--A--">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(376.64,98.06)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">A</text>
+</g>
+
+<rect x="376.64" y="91.84" width="3.96" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_11" apsname="51-VC----">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(392.78,253.71)">
+<text x="0" y="0" textLength="14.44" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">51VC</text>
+</g>
+
+<rect x="392.78" y="247.48" width="14.44" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_12" apsname="55-VC----">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(392.78,98.06)">
+<text x="0" y="0" textLength="14.44" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">55VC</text>
+</g>
+
+<rect x="392.78" y="91.84" width="14.44" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<g transform="translate(374.80,86.75)">
+<text x="0" y="0" textLength="7.65" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">PP</text>
+</g>
+
+<g transform="translate(376.64,242.39)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">P</text>
+</g>
+
+</g>
+<g id="grobject.CNCTREF_13" apsname="901-VC--A--">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(461.60,98.06)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">A</text>
+</g>
+
+<rect x="461.60" y="91.84" width="3.96" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_14" apsname="911-VC--A--">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(461.60,168.81)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">A</text>
+</g>
+
+<rect x="461.60" y="162.59" width="3.96" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_15" apsname="909-VC--A--">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(461.60,253.71)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">A</text>
+</g>
+
+<rect x="461.60" y="247.48" width="3.96" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_16" apsname="856-VC--A--">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(461.60,324.45)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">A</text>
+</g>
+
+<rect x="461.60" y="318.23" width="3.96" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_17" apsname="901-VC----">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(477.74,98.06)">
+<text x="0" y="0" textLength="17.56" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">901VC</text>
+</g>
+
+<rect x="477.74" y="91.84" width="17.56" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_18" apsname="911-VC----">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(477.74,168.81)">
+<text x="0" y="0" textLength="17.56" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">911VC</text>
+</g>
+
+<rect x="477.74" y="162.59" width="17.56" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_19" apsname="909-VC----">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(477.74,253.71)">
+<text x="0" y="0" textLength="17.56" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">909VC</text>
+</g>
+
+<rect x="477.74" y="247.48" width="17.56" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_20" apsname="856-VC----">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(477.74,324.45)">
+<text x="0" y="0" textLength="17.56" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">856VC</text>
+</g>
+
+<rect x="477.74" y="318.23" width="17.56" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_21" apsname="859-VC--A--">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(461.60,409.35)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">A</text>
+</g>
+
+<rect x="461.60" y="403.12" width="3.96" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_22" apsname="859-VC----">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(477.74,409.35)">
+<text x="0" y="0" textLength="17.56" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">859VC</text>
+</g>
+
+<rect x="477.74" y="403.12" width="17.56" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<g transform="translate(460.32,86.75)">
+<text x="0" y="0" textLength="6.51" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">76</text>
+</g>
+
+<g transform="translate(460.32,157.49)">
+<text x="0" y="0" textLength="6.51" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">28</text>
+</g>
+
+<g transform="translate(460.32,228.24)">
+<text x="0" y="0" textLength="6.51" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">73</text>
+</g>
+
+<g transform="translate(460.32,242.39)">
+<text x="0" y="0" textLength="6.51" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">74</text>
+</g>
+
+<g transform="translate(460.32,313.13)">
+<text x="0" y="0" textLength="6.51" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">18</text>
+</g>
+
+<g transform="translate(462.02,355.58)">
+<text x="0" y="0" textLength="3.12" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">3</text>
+</g>
+
+<g transform="translate(462.02,376.81)">
+<text x="0" y="0" textLength="3.12" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">5</text>
+</g>
+
+<g transform="translate(462.02,398.03)">
+<text x="0" y="0" textLength="3.12" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">4</text>
+</g>
+
+<g transform="translate(474.34,437.65)">
+<text x="0" y="0" textLength="14.44" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">85VU</text>
+</g>
+
+<g transform="translate(506.06,437.65)">
+<text x="0" y="0" textLength="18.69" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">SHELF</text>
+</g>
+
+<g transform="translate(474.34,267.86)">
+<text x="0" y="0" textLength="14.44" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">92VU</text>
+</g>
+
+<g transform="translate(506.06,267.86)">
+<text x="0" y="0" textLength="18.69" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">SHELF</text>
+</g>
+
+<g transform="translate(474.34,197.11)">
+<text x="0" y="0" textLength="14.44" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">91VU</text>
+</g>
+
+<g transform="translate(506.06,197.11)">
+<text x="0" y="0" textLength="18.69" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">SHELF</text>
+</g>
+
+</g>
+<g id="grobject.CNCTREF_23" apsname="920-VT--12--">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(563.40,218.62)">
+<text x="0" y="0" textLength="6.51" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">12</text>
+</g>
+
+<rect x="563.54" y="212.39" width="6.51" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.FINREF_4" apsname="920-VT---">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(559.30,253.71)">
+<text x="0" y="0" textLength="21.81" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">920VT &#160; </text>
+</g>
+
+<rect x="559.30" y="247.48" width="21.81" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<g transform="translate(564.39,235.31)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">S</text>
+</g>
+
+<g transform="translate(564.39,228.24)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">B</text>
+</g>
+
+<g transform="translate(564.96,242.39)">
+<text x="0" y="0" textLength="2.83" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">J</text>
+</g>
+
+</g>
+<g id="grobject.FINREF_5" apsname="910-VD---">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(630.09,175.89)">
+<text x="0" y="0" textLength="17.56" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">910VD</text>
+</g>
+
+<rect x="630.09" y="169.66" width="17.56" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_24" apsname="910-VD--A--">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(621.32,146.74)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">A</text>
+</g>
+
+<rect x="621.32" y="140.51" width="3.96" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_25" apsname="910-VD--A--">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(670.59,146.74)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">A</text>
+</g>
+
+<rect x="670.59" y="140.51" width="3.96" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<g transform="translate(658.70,175.89)">
+<text x="0" y="0" textLength="44.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">DIODE MODULE</text>
+</g>
+
+</g>
+<g id="grobject.FINREF_6" apsname="920-VD---">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(630.09,253.71)">
+<text x="0" y="0" textLength="17.56" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">920VD</text>
+</g>
+
+<rect x="630.09" y="247.48" width="17.56" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_26" apsname="920-VD--A--">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(621.32,224.84)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">A</text>
+</g>
+
+<rect x="621.32" y="218.62" width="3.96" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_27" apsname="920-VD--A--">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(670.59,224.84)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">A</text>
+</g>
+
+<rect x="670.59" y="218.62" width="3.96" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<g transform="translate(658.70,253.71)">
+<text x="0" y="0" textLength="44.74" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">DIODE MODULE</text>
+</g>
+
+<g transform="translate(619.76,158.06)">
+<text x="0" y="0" textLength="6.51" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">40</text>
+</g>
+
+<g transform="translate(669.32,158.06)">
+<text x="0" y="0" textLength="6.51" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">39</text>
+</g>
+
+<g transform="translate(619.76,236.16)">
+<text x="0" y="0" textLength="6.51" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">22</text>
+</g>
+
+<g transform="translate(671.01,236.16)">
+<text x="0" y="0" textLength="3.12" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">7</text>
+</g>
+
+</g>
+<g id="grobject.CNCTREF_28" apsname="910-VT--7--">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(763.33,147.87)">
+<text x="0" y="0" textLength="3.12" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">7</text>
+</g>
+
+<rect x="763.48" y="141.64" width="3.12" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.FINREF_7" apsname="910-VT---">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(757.53,182.96)">
+<text x="0" y="0" textLength="21.81" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">910VT &#160; </text>
+</g>
+
+<rect x="757.53" y="176.74" width="21.81" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_29" apsname="920-VT--12--">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(761.63,218.62)">
+<text x="0" y="0" textLength="6.51" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">12</text>
+</g>
+
+<rect x="761.78" y="212.39" width="6.51" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.FINREF_8" apsname="920-VT---">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(757.53,253.71)">
+<text x="0" y="0" textLength="21.81" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">920VT &#160; </text>
+</g>
+
+<rect x="757.53" y="247.48" width="21.81" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<g transform="translate(763.19,164.57)">
+<text x="0" y="0" textLength="2.83" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">J</text>
+</g>
+
+<g transform="translate(762.63,157.49)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">B</text>
+</g>
+
+<g transform="translate(762.63,228.24)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">K</text>
+</g>
+
+<g transform="translate(762.48,235.31)">
+<text x="0" y="0" textLength="4.25" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">C</text>
+</g>
+
+<g transform="translate(762.91,242.39)">
+<text x="0" y="0" textLength="3.40" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">T</text>
+</g>
+
+<g transform="translate(762.63,171.64)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">S</text>
+</g>
+
+</g>
+<g id="grobject.CNCTREF_30" apsname="1-SG--A--E">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(839.37,301.53)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">A</text>
+</g>
+
+<g transform="translate(847.87,301.53)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">E</text>
+</g>
+
+<rect x="839.37" y="295.31" width="12.46" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_31" apsname="1-SG--A--D">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(839.37,343.98)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">A</text>
+</g>
+
+<g transform="translate(847.87,343.98)">
+<text x="0" y="0" textLength="4.25" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">D</text>
+</g>
+
+<rect x="839.37" y="337.75" width="12.74" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_32" apsname="1-UA-2-A--A">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(839.37,216.64)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">A</text>
+</g>
+
+<g transform="translate(847.87,216.64)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">A</text>
+</g>
+
+<rect x="839.37" y="210.41" width="12.46" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_33" apsname="1-UA-1-A--E">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(839.37,75.14)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">A</text>
+</g>
+
+<g transform="translate(847.87,75.14)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">E</text>
+</g>
+
+<rect x="839.37" y="68.92" width="12.46" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.CNCTREF_34" apsname="1-UA-1-A--B">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(839.37,152.96)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">A</text>
+</g>
+
+<g transform="translate(847.87,152.96)">
+<text x="0" y="0" textLength="3.96" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">B</text>
+</g>
+
+<rect x="839.37" y="146.74" width="12.46" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+</g>
+<g id="grobject.FINREF_9" apsname="1-SG---">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(856.64,416.43)">
+<text x="0" y="0" textLength="11.61" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">1SG</text>
+</g>
+
+<rect x="856.64" y="410.20" width="11.61" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<g transform="translate(856.64,423.50)">
+<text x="0" y="0" textLength="18.69" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">T3CAS</text>
+</g>
+
+<g transform="translate(888.36,416.43)">
+<text x="0" y="0" textLength="33.13" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">COMPUTER</text>
+</g>
+
+</g>
+<g id="grobject.FINREF_10" apsname="1-UA-2--">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(856.64,246.63)">
+<text x="0" y="0" textLength="14.44" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">1UA2</text>
+</g>
+
+<rect x="856.64" y="240.41" width="14.44" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<g transform="translate(888.36,246.63)">
+<text x="0" y="0" textLength="107.89" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">MULTIFUNCTION COMPUTER 2 (MFC2)</text>
+</g>
+
+</g>
+<g id="grobject.FINREF_11" apsname="1-UA-1--">
+<g clip-path="url(#cp450225149)">
+<g transform="translate(856.64,182.96)">
+<text x="0" y="0" textLength="14.44" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">1UA1</text>
+</g>
+
+<rect x="856.64" y="176.74" width="14.44" height="6.23" fill="#000000" stroke="none" opacity="0" class="aps-region"/>
+</g>
+</g>
+<g clip-path="url(#cp450225149)">
+<g transform="translate(888.36,182.96)">
+<text x="0" y="0" textLength="107.89" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">MULTIFUNCTION COMPUTER 1 (MFC1)</text>
+</g>
+
+<g transform="translate(842.34,86.75)">
+<text x="0" y="0" textLength="7.08" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">6E</text>
+</g>
+
+<g transform="translate(842.49,164.57)">
+<text x="0" y="0" textLength="6.80" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">3F</text>
+</g>
+
+<g transform="translate(841.21,228.24)">
+<text x="0" y="0" textLength="9.35" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">14J</text>
+</g>
+
+<g transform="translate(840.93,313.13)">
+<text x="0" y="0" textLength="9.91" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">13F</text>
+</g>
+
+<g transform="translate(840.93,355.58)">
+<text x="0" y="0" textLength="9.91" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">10F</text>
+</g>
+
+<g transform="translate(840.64,376.81)">
+<text x="0" y="0" textLength="10.48" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">10H</text>
+</g>
+
+<g transform="translate(840.79,398.03)">
+<text x="0" y="0" textLength="10.19" lengthAdjust="spacingAndGlyphs" fill="#000000" font-family="Helvetica,sans-serif" font-size="8.14">10A</text>
+</g>
+
+</g>
+
+<style type="text/css">
+.aps-region:hover{stroke:red;opacity:0.5;}
+
+</style>
+<!--end metafileId:pictureId-ICN-ATR-A-344804-A-FB429-06MUE-A-01-01:ICN-ATR-A-344804-A-FB429-06MUE-A-01-01-->
+</svg>

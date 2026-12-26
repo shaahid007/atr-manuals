@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<standaloneMeta>
+    <softwareVersion>1.0</softwareVersion>
+    <contentList>
+        <content>
+            <title>Line Maintenance - Line Maintenance for ATR</title>
+            <subtitle>ATR72 - DQA7 - Revision Date: 01-Jan-2025</subtitle>
+            <productionOrder>000042168861</productionOrder>
+        </content>
+        <content>
+            <title>TEM - Tool Equipment Manual for ATR</title>
+            <subtitle>ATR42, ATR72 - Revision Date: 01-Jan-2025</subtitle>
+            <productionOrder>000042167693</productionOrder>
+        </content>
+        <content>
+            <title>CML - Consumable Material List for ATR</title>
+            <subtitle>ATR42, ATR72 - Revision Date: 01-Jan-2025</subtitle>
+            <productionOrder>000042167770</productionOrder>
+        </content>
+    </contentList>
+</standaloneMeta>
