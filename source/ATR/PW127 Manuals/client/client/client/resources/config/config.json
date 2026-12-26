@@ -1,0 +1,10 @@
+{
+  "server": {
+    "ip": "nav.iasl.aero",
+    "port": "13374"
+  },
+  "updates": {
+    "autoUpdate": true
+  },
+  "forceSingleInstance": true
+}
