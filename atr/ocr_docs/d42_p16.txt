@@ -1,0 +1,55 @@
+THALES
+
+Service Information Letter
+
+(f) Check of installation
+
+After installation, Execute « PMAT Software» link and check if the PMAT starts
+correctly.
+
+NOTE: The name of the PMAT Software windows shortcut is by default:
+DLD_utilities
+
+To be sure the Ethernet network is correctly connected:
+
+- Install the computer with “PMAT software" on aircraft and connect the Ethernet
+cable on the appropriate plug, in upload condition described in Aircraft manual.
+
+- Execute a CPM, SWM configuration checked as described in THAV/SIL-1309
+paragraph 3.D. If you cannot performed a configuration checked, check the IP
+address of the computer (refer paragraph 3 or 4) and if the firewall is activated
+or not (normally the firewall must be deactivated).
+
+(g) Troubleshooting
+1 PMAT Software suite installation error message
+
+After starting the PMAT software (DLD_Utilities), the following error message
+can be displayed.
+
+ERROR CONNECTION
+
+Software licence key is either not found or not
+
+® correct!
+
+Ask THALES AVIONICS S.A. for a new one
+
+Actions: Check, you gave the correct information to your Thales Field Support
+Manager (laptop disk number and other information identified in
+paragraph 3.A.2.) for the licence numbers generation of this laptop.
+
+Check that the serial number of the PMAT SW CD used for the
+installation is the same than the one used to generate the licence
+numbers.
+
+Uninstall and install again the PMAT software, pay attention to the
+difference between the License Key (sent by mail) and serial number
+(printed on CD).
+
+Check if the license number is correctly written (without uppercase
+letter).
+
+Date: APR 13/2012 THAV/SIL-1317
+
+Issue: 07 - AUG 11/2021 Page: 14
+© THALES AVS FRANCE SAS

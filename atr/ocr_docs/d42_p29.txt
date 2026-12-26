@@ -1,0 +1,27 @@
+THALES
+
+Service Information Letter
+
+(e) Check of installation
+
+After installation, execute the PMAT software shortcut and check if the PMAT
+Starts correctly.
+
+NOTE: The name of the PMAT Software windows shortcut is by default:
+Dataloader
+
+To be sure the Ethernet network is correctly connected:
+
+- Install the computer with PMAT software” on aircraft and connect the Ethernet
+cable on the appropriate plug, in upload condition described in Aircraft manual.
+
+- Execute a CPM, SWM configuration checked as described in THAV/SIL-1309
+paragraph 3.D. If you cannot performed a configuration checked, check if the
+firewall is activated or not (normally the firewall must be deactivated
+automatically by the installer). If firewall is not activated, check the IP address of
+laptop as described in 3.A.1.C or 3.A.1.D.
+
+Date: APR 13/2012 THAV/SIL-1317
+
+Issue: 07 - AUG 11/2021 Page: 27
+© THALES AVS FRANCE SAS

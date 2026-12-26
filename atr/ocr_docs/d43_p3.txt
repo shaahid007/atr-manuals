@@ -1,0 +1,58 @@
+THALES
+
+THALES AVS FRANCE SAS
+Vendor Code F9111
+
+75-77 Avenue Marcel Dassault
+33700 Mérignac - France
+Tel: +33 (0)5 24 44 77 40
+
+www.thalesgroup.com
+
+SERVICE INFORMATION LETTER
+
+PROCEDURE TO UPLOAD FLIGHT WARNING MAIN CONFIGURATION FILE (FWMCF) AND
+CUSTOMIZED NORMAL CHECK LIST FILE (FWALCF) USING THALES PMAT
+
+SOFTWARE SUITE
+
+1. Effectivity
+
+This Service Information Letter is applicable to the PMAT Software Suite PNR G2942AAC03,
+PNR G2942AAD01 and PNR G2942AAE01.
+
+NOTE: The PMAT Software Suite is delivered through Thales AVS PMAT software suite
+Master media PNR F1422907 for Software Suite PNR G2942AAC03, PNR F1424010
+for Software Suite PNR G2942AAD01 or PNR F1424538 for Software Suite
+PNR G2942AAE01.
+
+2. Reason
+This Service Information Letter provides Users with the specific procedure to install, on ATR-
+600 Thales AVS Suite, the Flight Warning Main Configuration file for Flight Warning System on
+the Core Processing Module (CPM) PNR C13158MA01 and subsequent changes.
+
+With Avionics Suite Standard 3, a new file can be downloaded on aircraft: Customized Normal
+Check List File (FWALCF), created by Airline on Thales Customer Online.
+
+This Service Information Letter is applicable also Customized Normal Check List File
+(FWALCF).
+
+3. Description
+A. General
+
+To connect the laptop with PMAT Software Suite, to know the specific condition to upload
+Operational Softwares and to check all upload on aircraft, please refer to Aircraft manual.
+
+NOTES: The PMAT software suite PNR G2942AACO3 is delivered by the PMAT Master
+Software Suite media PNR F1422907 and installed following instructions of
+THAV/SIL-1317.
+
+The PMAT software suite PNR G2942AAD01 is delivered through PMAT Master
+
+Software Suite media PNR F1424010 and installed following instructions of
+THAV/SIL-1317.
+
+Date: NOV 05/2012 THAV/SIL-1 335
+
+Issue: 05 - AUG 11/2021 Page: 1 of 18
+© THALES AVS FRANCE SAS

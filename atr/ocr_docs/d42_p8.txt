@@ -1,0 +1,62 @@
+THALES
+
+Service Information Letter
+
+2) Set the ATR IP address:
+
+- On Windows, go to *Control Panel".
+
+- Select "Network connection".
+
+- On "Network connection" panel,
+taco a right click on local Network
+
+~ Select “Properties”.
+
+- Select "Internet Protocole (TCP/IP) and
+click on 3 Properties".
+
+- Select "Use the following IP address".
+- On "IP address", type 10.11.0.0.
+
+- On "Under Network Mask" or "Subnet
+mask", type 255.0.0.0.
+
+- Click on "Ok".
+
+Protocol (TCPAP) Propurtins
+
+= =
+
+Yoru can gat IP settings acigred watonancaly d your nent appoer
+ths casas Othervese, you need to otk your netwrcds, scbrerertistor bor
+the aopropnate IP veminge
+
+O.Diten IP eckons mitomaticly
+© Ue the feicodeg FP adhere
+[P sddeos wn o 6
+‘Sy uaa 0.0 0
+Detout gotenay. a ’
+© Une the tocar DNS cerver aachessen:
+referred DNS sareet
+ponate ONS server
+[_ox_§ [Cea ]|
+
+(d) Laptop network configuration for Win 7 professional
+
+1) Disable the Windows firewall:
+- On Windows, go to “Control Panel".
+- Select “System and Security”.
+
+- Select "Turn Windows Firewall on or
+off* and disable the firewall.
+
+Date: APR 13/2012
+
+Issue: 07 - AUG 11/2021
+© THALES AVS FRANCE SAS
+
+THAV/SIL-1317
+
+Page: 6
+

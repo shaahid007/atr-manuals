@@ -1,0 +1,41 @@
+{
+ "121CC01A02": [
+  "<partSpec id=\"part-121CC01A02.F0214\"> <partIdent partNumberValue=\"121CC01A02\" manufacturerCodeValue=\"F0214\"/> <itemIdentData> <descrForPart>BATTERY CHARGE CONTACTOR</descrForPart> <partKeyword>CONTACTR</partKeyword> <shortName>M</shortName> </itemIdentData> <procurementData> <enterpriseRef enterpriseType=\"spl\" manufacturerCodeValue=\"F0214\"/> </procurementData> <techData> <sparePartClass sparePartClassCode=\"1\"/> <partUsage partUsageCode=\"pu52\"/> </techData> <refs> <externalPubRef> <externalPubRefIdent> <externalPubCode pubCodingScheme=\"CMM\">240025</externalPubCode> <externalPubTitle>CMM 24-00-25 (F0214)</externalPubTitle> </externalPubRefIdent> <externalPubRefAddressItems> <responsiblePartnerCompany enterpriseCode=\"F0214\"/> </externalPubRefAddressItems> </externalPubRef> </refs> </partSpec>"
+ ],
+ "2995-100-00-11": [
+  "<partSpec id=\"part-2995-100-00-11.F9111\"> <partIdent partNumberValue=\"2995-100-00-11\" manufacturerCodeValue=\"F9111\"/> <itemIdentData> <descrForPart>SHUNT-BAT CHRG DISCH</descrForPart> <partKeyword>SHUNT</partKeyword> <shortName>M</shortName> </itemIdentData> <procurementData> <enterpriseRef enterpriseType=\"spl\" manufacturerCodeValue=\"F9111\"/> </procurementData> <techData> <sparePartClass sparePartClassCode=\"1\"/> <partUsage partUsageCode=\"pu52\"/> </techData> <refs> <externalPubRef> <externalPubRefIdent> <externalPubCode pubCodingScheme=\"CMM\">243111</externalPubCode> <externalPubTitle>CMM 24-31-11 (F9111)</externalPubTitle> </externalPubRefIdent> <externalPubRefAddressItems> <responsiblePartnerCompany enterpriseCode=\"F9111\"/> </externalPubRefAddressItems> </externalPubRef> </refs> </partSpec>"
+ ],
+ "40678-2": [
+  "<partSpec id=\"part-40678-2.F6177\"> <partIdent partNumberValue=\"40678-2\" manufacturerCodeValue=\"F6177\"/> <itemIdentData> <descrForPart>BATTERY-MAIN</descrForPart> <partKeyword>BATTERY</partKeyword> <shortName>M</shortName> </itemIdentData> <procurementData> <enterpriseRef enterpriseType=\"spl\" manufacturerCodeValue=\"F6177\"/> </procurementData> <techData> <sparePartClass sparePartClassCode=\"2\"/> <partUsage partUsageCode=\"pu52\"/> </techData> <refs> <externalPubRef> <externalPubRefIdent> <externalPubCode pubCodingScheme=\"CMM\">243115</externalPubCode> <externalPubTitle>CMM 24-31-15 (F6177)</externalPubTitle> </externalPubRefIdent> <externalPubRefAddressItems> <responsiblePartnerCompany enterpriseCode=\"F6177\"/> </externalPubRefAddressItems> </externalPubRef> </refs> </partSpec>"
+ ],
+ "4078-2": [
+  "<partSpec id=\"part-4078-2.F6177\"> <partIdent partNumberValue=\"4078-2\" manufacturerCodeValue=\"F6177\"/> <itemIdentData> <descrForPart>BATTERY-MAIN</descrForPart> <partKeyword>BATTERY</partKeyword> <shortName>M</shortName> </itemIdentData> <procurementData> <enterpriseRef enterpriseType=\"spl\" manufacturerCodeValue=\"F6177\"/> </procurementData> <techData> <sparePartClass sparePartClassCode=\"2\"/> <partUsage partUsageCode=\"pu52\"/> </techData> <refs> <externalPubRef> <externalPubRefIdent> <externalPubCode pubCodingScheme=\"CMM\">243115</externalPubCode> <externalPubTitle>CMM 24-31-15 (F6177)</externalPubTitle> </externalPubRefIdent> <externalPubRefAddressItems> <responsiblePartnerCompany enterpriseCode=\"F6177\"/> </externalPubRefAddressItems> </externalPubRef> </refs> </partSpec>"
+ ],
+ "416487": [
+  "<partSpec id=\"part-416487.F6177\"> <partIdent partNumberValue=\"416487\" manufacturerCodeValue=\"F6177\"/> <itemIdentData> <descrForPart>BATTERY-MAIN</descrForPart> <partKeyword>BATTERY</partKeyword> <shortName>M</shortName> </itemIdentData> <procurementData> <enterpriseRef enterpriseType=\"spl\" manufacturerCodeValue=\"F6177\"/> </procurementData> <techData> <sparePartClass sparePartClassCode=\"2\"/> <partUsage partUsageCode=\"pu52\"/> </techData> <refs> <externalPubRef> <externalPubRefIdent> <externalPubCode pubCodingScheme=\"CMM\">243099</externalPubCode> <externalPubTitle>CMM 24-30-99 (F6177)</externalPubTitle> </externalPubRefIdent> <externalPubRefAddressItems> <responsiblePartnerCompany enterpriseCode=\"F6177\"/> </externalPubRefAddressItems> </externalPubRef> </refs> </partSpec>"
+ ],
+ "ES722VT": [
+  "<partSpec id=\"part-ES722VT.NP\"> <partIdent partNumberValue=\"ES722VT\" manufacturerCodeValue=\"NP\"/> <itemIdentData> <descrForPart>STRIP-TERMINAL</descrForPart> <partKeyword>STRIP</partKeyword> <shortName>M</shortName> </itemIdentData> <techData> <sparePartClass sparePartClassCode=\"0\"/> <partUsage partUsageCode=\"pu58\"/> </techData> </partSpec>"
+ ],
+ "NSA931321-500": [
+  "<partSpec id=\"part-NSA931321-500.F6198\"> <partIdent partNumberValue=\"NSA931321-500\" manufacturerCodeValue=\"F6198\"/> <itemIdentData> <descrForPart>CIRCUIT BREAKER</descrForPart> <partKeyword>BREAKER</partKeyword> <shortName>M</shortName> <limitedPartNumber>NSA931321</limitedPartNumber> </itemIdentData> <procurementData> <enterpriseRef enterpriseType=\"osc\" manufacturerCodeValue=\"F6198\"/> <enterpriseRef enterpriseType=\"spl\" manufacturerCodeValue=\"F6198\"/> </procurementData> <techData> <sparePartClass sparePartClassCode=\"1\"/> <partUsage partUsageCode=\"pu01\"/> </techData> <partRefGroup> <optionalPart> <partRef partNumberValue=\"84306-019\" manufacturerCodeValue=\"F9111\"/> </optionalPart> </partRefGroup> </partSpec>"
+ ],
+ "S9251302320000": [
+  "<partSpec id=\"part-S9251302320000.FB429\"> <partIdent partNumberValue=\"S9251302320000\" manufacturerCodeValue=\"FB429\"/> <itemIdentData> <descrForPart>BAR</descrForPart> <partKeyword>BAR</partKeyword> <shortName>M</shortName> </itemIdentData> <procurementData> <enterpriseRef enterpriseType=\"spl\" manufacturerCodeValue=\"FB429\"/> </procurementData> <techData> <sparePartClass sparePartClassCode=\"1\"/> <partUsage partUsageCode=\"pu51\"/> </techData> </partSpec>"
+ ],
+ "S9251302320100": [
+  "<partSpec id=\"part-S9251302320100.FB429\"> <partIdent partNumberValue=\"S9251302320100\" manufacturerCodeValue=\"FB429\"/> <itemIdentData> <descrForPart>BAR</descrForPart> <partKeyword>BAR</partKeyword> <shortName>M</shortName> </itemIdentData> <procurementData> <enterpriseRef enterpriseType=\"spl\" manufacturerCodeValue=\"FB429\"/> </procurementData> <techData> <sparePartClass sparePartClassCode=\"1\"/> <partUsage partUsageCode=\"pu51\"/> </techData> </partSpec>"
+ ],
+ "S9251603920000": [
+  "<partSpec id=\"part-S9251603920000.FB429\"> <partIdent partNumberValue=\"S9251603920000\" manufacturerCodeValue=\"FB429\"/> <itemIdentData> <descrForPart>BAR</descrForPart> <partKeyword>BAR</partKeyword> <shortName>M</shortName> </itemIdentData> <procurementData> <enterpriseRef enterpriseType=\"spl\" manufacturerCodeValue=\"FB429\"/> </procurementData> <techData> <sparePartClass sparePartClassCode=\"1\"/> <partUsage partUsageCode=\"pu51\"/> </techData> </partSpec>"
+ ],
+ "SM150D16": [
+  "<partSpec id=\"part-SM150D16.K0955\"> <partIdent partNumberValue=\"SM150D16\" manufacturerCodeValue=\"K0955\"/> <itemIdentData> <descrForPart>CONTACTOR</descrForPart> <partKeyword>CONTACTR</partKeyword> <shortName>M</shortName> </itemIdentData> <procurementData> <enterpriseRef enterpriseType=\"spl\" manufacturerCodeValue=\"K0955\"/> </procurementData> <techData> <sparePartClass sparePartClassCode=\"1\"/> <partUsage partUsageCode=\"pu52\"/> </techData> </partSpec>"
+ ],
+ "SM150D19": [
+  "<partSpec id=\"part-SM150D19.K0955\"> <partIdent partNumberValue=\"SM150D19\" manufacturerCodeValue=\"K0955\"/> <itemIdentData> <descrForPart>CONTACTOR</descrForPart> <partKeyword>CONTACTR</partKeyword> <shortName>M</shortName> </itemIdentData> <procurementData> <enterpriseRef enterpriseType=\"spl\" manufacturerCodeValue=\"K0955\"/> </procurementData> <techData> <sparePartClass sparePartClassCode=\"1\"/> <partUsage partUsageCode=\"pu52\"/> </techData> </partSpec>"
+ ],
+ "SM400D38": [
+  "<partSpec id=\"part-SM400D38.K0955\"> <partIdent partNumberValue=\"SM400D38\" manufacturerCodeValue=\"K0955\"/> <itemIdentData> <descrForPart>DC CONTACTOR</descrForPart> <partKeyword>CONTACTR</partKeyword> <shortName>M</shortName> </itemIdentData> <procurementData> <enterpriseRef enterpriseType=\"spl\" manufacturerCodeValue=\"K0955\"/> </procurementData> <techData> <sparePartClass sparePartClassCode=\"1\"/> <partUsage partUsageCode=\"pu52\"/> </techData> </partSpec>"
+ ]
+}

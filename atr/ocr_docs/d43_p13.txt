@@ -1,0 +1,41 @@
+THALES
+
+Service Information Letter
+
+C. For PMAT Software Suite PNR G2942AAD01 and PNR G2942AAE01.
+
+Before each PMAT operation, Antivirus database of Antivirus software must be updated
+and an Antivirus scan of PMAT laptop must be done. In case of virus detection, the
+antivirus report must be send to ATR and wait ATR answer before continue further
+operation on contaminated PMAT laptop.
+
+An antivirus scan of Resident Compact Flash must be done before Resident Compact Flash
+update. In case of virus detection, the antivirus report must be send to ATR and wait ATR
+answer before continue further operation on contaminated Resident Compact Flash.
+
+During Resident Compact Flash update, the antivirus software must be activated.
+
+(1) PMAT Software Suite launch procedure
+
+- Switch on the Laptop.
+- Execute «PMAT Softwares link.
+
+NOTES: The name of the PMAT Software
+windows shortcut is by default:
+
+Dataloader
+Be sure that the shortcut is set in »)
+order to run the PMAT software as
+
+administrator mode (refer to
+THAV/SIL-1317 for shortcut
+settings). Else execute "PMAT
+Software" link as administrator
+(click right and select run as
+administrator).
+
+Date: NOV 05/2012 THAV/SIL-1 335
+
+Issue: 05 - AUG 11/2021 Page: 11
+© THALES AVS FRANCE SAS
+

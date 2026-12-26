@@ -1,0 +1,155 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.atr{font-family:var(--font-anthropic-sans);color:var(--color-fg)}
+.atr h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0 0 var(--cds-gap-sm)}
+.atr h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:var(--cds-gap-xl) 0 var(--cds-gap-xs)}
+.atr .lede{color:var(--color-fg-muted);margin:0 0 var(--cds-gap-lg);max-width:60em}
+.atr .sub{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:0 0 var(--cds-gap-sm)}
+.atr .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--cds-gap-md)}
+.atr .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.atr .card .lbl{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.atr .card .big{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums}
+.atr .card .sm{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
+.atr .wrap{overflow-x:auto}
+.atr table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
+.atr th,.atr td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.atr th{color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.atr td.n,.atr th.n{text-align:right}
+.atr .bad{color:var(--color-bad)}.atr .ok{color:var(--color-ok)}.atr .warn{color:var(--color-warn)}
+.atr .chart{position:relative;min-height:220px}
+.atr .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:6px 8px;font-size:var(--cds-font-size-caption);display:none;z-index:2;max-width:240px}
+.atr .chart text{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption)}
+.atr ul.gaps{padding-left:1.2em;margin:0}.atr ul.gaps li{margin:0 0 var(--cds-gap-xs)}
+.atr ol.warns{padding-left:1.4em;margin:0;font-size:var(--cds-font-size-caption)}.atr ol.warns li{margin:0 0 var(--cds-gap-xs)}
+.atr .legend{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);display:flex;gap:var(--cds-gap-md);flex-wrap:wrap;margin:0 0 var(--cds-gap-xs)}
+.atr .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+</style>
+<div class="atr" data-read lang="en">
+<h1 id="top">ATR manuals and documents: what we have</h1>
+<p class="lede" id="takeaway">The two ATRnavX packages (revision 1 Jan 2025) hold <b data-draw="total-dm" data-source="total_dm">—</b> data modules across ATR 72 and ATR 42. Every warning and caution is recovered, but <b data-draw="missing-tails" data-source="tails" data-field="tail">—</b> is not covered, and wiring exists only as drawings plus <b data-draw="links72" data-source="links72">—</b> pin-to-pin links inside ATR 72 fault isolation tasks.</p>
+
+<h2 id="contents">What is in each package</h2>
+<p class="sub">Counts from the Line Maintenance XML for ATR 72 (DQA7) and ATR 42 (DQA4).</p>
+<div class="cards" id="kpis">
+ <div class="card" id="k-dm"><div class="lbl">Data modules</div><div class="big"><span data-draw="kpi" data-source="counts" data-field="data_modules" data-where="type=ATR72">—</span></div><div class="sm">ATR 42: <span data-draw="kpi" data-source="counts" data-field="data_modules" data-where="type=ATR42">—</span></div></div>
+ <div class="card" id="k-afi"><div class="lbl">Fault isolation procedures</div><div class="big"><span data-draw="kpi" data-source="counts" data-field="fault_isolation_tasks" data-where="type=ATR72">—</span></div><div class="sm">ATR 42: <span data-draw="kpi" data-source="counts" data-field="fault_isolation_tasks" data-where="type=ATR42">—</span></div></div>
+ <div class="card" id="k-mp"><div class="lbl">Maintenance procedures</div><div class="big"><span data-draw="kpi" data-source="counts" data-field="procedures" data-where="type=ATR72">—</span></div><div class="sm">ATR 42: <span data-draw="kpi" data-source="counts" data-field="procedures" data-where="type=ATR42">—</span></div></div>
+ <div class="card" id="k-pn"><div class="lbl">Part numbers in IPD</div><div class="big"><span data-draw="kpi" data-source="counts" data-field="part_numbers" data-where="type=ATR72">—</span></div><div class="sm">ATR 42: <span data-draw="kpi" data-source="counts" data-field="part_numbers" data-where="type=ATR42">—</span></div></div>
+ <div class="card" id="k-wd"><div class="lbl">Wiring and schematic modules</div><div class="big"><span data-draw="kpi" data-source="counts" data-field="wiring_sheets" data-where="type=ATR72">—</span></div><div class="sm">ATR 42: <span data-draw="kpi" data-source="counts" data-field="wiring_sheets" data-where="type=ATR42">—</span></div></div>
+ <div class="card" id="k-w"><div class="lbl">Procedures carrying warnings or cautions</div><div class="big"><span data-draw="kpi" data-source="counts" data-field="procedures_with_warnings" data-where="type=ATR72">—</span></div><div class="sm">ATR 42: <span data-draw="kpi" data-source="counts" data-field="procedures_with_warnings" data-where="type=ATR42">—</span></div></div>
+</div>
+<p class="sub">Large numbers show ATR 72. Fault isolation counts the actual procedures, not ATR's index and confirmation pages.</p>
+
+<h2 id="fleet">Coverage by tail</h2>
+<p class="sub">Is each aircraft in the ATRnavX package, what ATR has on record for its SBs, and is there a delivery mod list.</p>
+<div class="wrap"><table id="tails-table" data-source="tails" data-row-key="tail">
+<thead><tr><th data-field="tail">Tail</th><th data-field="msn">MSN</th><th data-field="model">Type</th><th data-field="in_atrnavx_package">In package</th><th class="n" data-field="sb_embodied">SB embodied</th><th class="n" data-field="sb_scheduled">SB scheduled</th><th class="n" data-field="sb_not_reported">SB not reported</th><th data-field="mod_list">Mod list</th><th class="n" data-field="mods_embodied">Mods embodied</th></tr></thead>
+<tbody data-draw="tails-body"></tbody></table></div>
+
+<h2 id="afi-chart-h">Where troubleshooting lives</h2>
+<p class="sub">ATR 72 fault isolation procedures by ATA chapter, and the pin-to-pin wiring links ATR wrote into them.</p>
+<div class="legend"><span><i class="sw" data-draw="sw0"></i>Fault isolation procedures</span><span><i class="sw" data-draw="sw1"></i>Wiring links (pin to pin)</span></div>
+<div class="chart" id="afi-chart" data-draw="afi-chart" data-source="by_chapter"></div>
+
+<h2 id="types-h">What the procedures are</h2>
+<p class="sub">ATR 72 maintenance procedures by task type (S1000D info code).</p>
+<div class="chart" id="types-chart" data-draw="types-chart" data-source="task_types" style="min-height:180px"></div>
+
+<h2 id="common-h">How much ATR 42 and ATR 72 share</h2>
+<p class="sub">Identical part numbers and identical data module codes in both packages.</p>
+<div class="wrap"><table id="common-table" data-source="common" data-row-key="what">
+<thead><tr><th data-field="what">Item</th><th class="n" data-field="atr72_only">ATR 72 only</th><th class="n" data-field="both">Both</th><th class="n" data-field="atr42_only">ATR 42 only</th></tr></thead>
+<tbody data-draw="common-body"></tbody></table></div>
+
+<h2 id="cmm-h">Your CMMs matched to fitted equipment</h2>
+<p class="sub">Each CMM on the laptop, checked against ATR's part number list and IPD. Wheels and brakes differ by type; galley, flashlight and some seat CMMs match nothing in ATR's parts data (likely cabin items fitted by EO or vendor).</p>
+<div class="wrap"><table id="cmm-table" data-source="cmm_match" data-row-key="document">
+<thead><tr><th data-field="cmm">CMM</th><th data-field="document">Document</th><th data-field="applies_to">Applies to</th><th data-field="atr72_equipment">ATR 72 equipment</th><th data-field="atr42_equipment">ATR 42 equipment</th></tr></thead>
+<tbody data-draw="cmm-body"></tbody></table></div>
+
+<h2 id="docs-h">Supporting documents indexed</h2>
+<div class="wrap"><table id="docs-table" data-source="docs" data-row-key="kind">
+<thead><tr><th data-field="kind">Kind</th><th class="n" data-field="documents">Documents</th><th class="n" data-field="pages">Pages</th></tr></thead>
+<tbody data-draw="docs-body"></tbody></table></div>
+
+<h2 id="warn-h">Most frequent warnings (ATR 72)</h2>
+<p class="sub">ATR stores these texts apart from the procedures; they were recovered from the ATRnavX database and attached back to each procedure.</p>
+<ol class="warns" id="warn-list" data-source="warnings" data-draw="warn-list"></ol>
+
+<h2 id="gaps-h">Gaps to close</h2>
+<ul class="gaps" id="gaps">
+ <li>The packages are the 1 Jan 2025 revision; TRAX already cites July 2026 tasks. Download the December 2026 Line Maintenance packages for both types.</li>
+ <li>The ATR 42 package covers only IAW and IAX. IAV joined after this revision, so it needs the new package.</li>
+ <li>No delivery mod list on file for IAW (MSN 1601).</li>
+ <li>Most SBs read "not reported" in ATR's data, so per-tail SB status must come from IASL's own records (TRAX).</li>
+ <li>No wire list or equipment list exists as data; wiring drawings are images. OCR plus the fault isolation links are the route to smart wiring.</li>
+ <li>PW127 manuals are not on the laptop; the P&amp;WC viewer reads them from the company server.</li>
+</ul>
+</div>
+<script>
+dash.calc('total_dm', {inputs: ['counts'], title: 'Data modules, both types', description: 'ATR 72 plus ATR 42 data modules.', fn: (counts) => counts.reduce((s, r) => s + Number(r.data_modules || 0), 0)});
+dash.calc('links72', {inputs: ['by_chapter'], title: 'ATR 72 wiring links in fault isolation', description: 'Pin-to-pin wiring links, summed over ATA chapters.', fn: (by_chapter) => by_chapter.reduce((s, r) => s + Number(r.wiring_links_atr72 || 0), 0)});
+window.atrFmt = d3.format(',');
+</script>
+<script>
+const put = (el, d, f) => { if (d.status !== 'ok') { el.textContent = '—'; return false; } f(); return true; };
+dash.draw('total-dm', (el) => { const d = dash.data('total_dm'); put(el, d, () => { el.textContent = atrFmt(d.data); }); });
+dash.draw('links72', (el) => { const d = dash.data('links72'); put(el, d, () => { el.textContent = atrFmt(d.data); }); });
+dash.draw('missing-tails', (el) => { const d = dash.data('tails'); put(el, d, () => { const m = d.data.filter((r) => r.in_atrnavx_package === 'No').map((r) => r.tail); el.textContent = m.length ? m.join(', ') : 'no tail'; }); });
+dash.draw('kpi', (el) => {
+  const d = dash.data('counts');
+  put(el, d, () => { const t = (el.dataset.where || '').split('=')[1]; const r = d.data.find((x) => x.type === t); el.textContent = r ? atrFmt(Number(r[el.dataset.field])) : '—'; });
+});
+function rowsInto(tbody, rows, cols) {
+  tbody.replaceChildren(...rows.map((r) => { const tr = document.createElement('tr'); cols.forEach(([k, cls, fmt]) => { const td = document.createElement('td'); if (cls) td.className = cls; const v = r[k]; td.textContent = v === null || v === undefined || v === '' ? '—' : (fmt ? fmt(v, r) : String(v)); tr.appendChild(td); }); return tr; }));
+}
+function failRow(tbody, d, n) { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = n; td.textContent = d.status === 'error' ? 'Could not load this table.' : 'Loading…'; tr.appendChild(td); tbody.replaceChildren(tr); }
+const num = (v) => atrFmt(Number(v));
+dash.draw('tails-body', (tb) => {
+  const d = dash.data('tails'); if (d.status !== 'ok') return failRow(tb, d, 9);
+  rowsInto(tb, d.data, [['tail'], ['msn'], ['model'], ['in_atrnavx_package', null], ['sb_embodied', 'n', num], ['sb_scheduled', 'n', num], ['sb_not_reported', 'n', num], ['mod_list'], ['mods_embodied', 'n', num]]);
+  tb.querySelectorAll('tr').forEach((tr, i) => { const r = d.data[i]; tr.children[3].className = r.in_atrnavx_package === 'No' ? 'bad' : ''; tr.children[7].className = r.mod_list === 'No' ? 'warn' : ''; });
+});
+dash.draw('common-body', (tb) => { const d = dash.data('common'); if (d.status !== 'ok') return failRow(tb, d, 4); rowsInto(tb, d.data, [['what'], ['atr72_only', 'n', num], ['both', 'n', num], ['atr42_only', 'n', num]]); });
+dash.draw('cmm-body', (tb) => { const d = dash.data('cmm_match'); if (d.status !== 'ok') return failRow(tb, d, 5); rowsInto(tb, d.data, [['cmm'], ['document'], ['applies_to'], ['atr72_equipment'], ['atr42_equipment']]); tb.querySelectorAll('tr').forEach((tr, i) => { if (/No match/.test(d.data[i].applies_to)) tr.children[2].className = 'warn'; }); });
+dash.draw('docs-body', (tb) => { const d = dash.data('docs'); if (d.status !== 'ok') return failRow(tb, d, 3); rowsInto(tb, d.data, [['kind'], ['documents', 'n', num], ['pages', 'n', num]]); });
+dash.draw('warn-list', (ol) => {
+  const d = dash.data('warnings'); if (d.status !== 'ok') { ol.replaceChildren(); return; }
+  ol.replaceChildren(...d.data.map((r, i) => { const li = document.createElement('li'); const t = document.createElement('span'); t.textContent = r.text + ' '; const n = document.createElement('b'); n.dataset.source = 'warnings'; n.dataset.field = 'procedures'; n.dataset.row = String(i); n.textContent = '(' + atrFmt(r.procedures) + ' procedures)'; li.append(t, n); return li; }));
+});
+dash.draw('sw0', (el) => { el.style.background = dash.colors[0]; });
+dash.draw('sw1', (el) => { el.style.background = dash.colors[1]; });
+function hbars(el, rows, label, series, opts) {
+  el.replaceChildren();
+  const W = Math.max(280, el.clientWidth), rowH = series.length > 1 ? 26 : 22, H = rows.length * rowH + 28;
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', opts.aria);
+  const tmp = svg.append('g'); let lw = 0; rows.forEach((r) => { const t = tmp.append('text').text(label(r)); lw = Math.max(lw, t.node().getComputedTextLength()); }); tmp.remove();
+  const m = {l: Math.min(lw + 10, W * 0.5), r: 44, t: 4, b: 22};
+  const max = d3.max(rows, (r) => d3.max(series, (s) => +r[s])) || 1;
+  const x = d3.scaleLinear().domain([0, max]).nice().range([m.l, W - m.r]);
+  const y = d3.scaleBand().domain(rows.map((_, i) => i)).range([m.t, H - m.b]).padding(0.25);
+  svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor((W - m.l) / 80))).tickFormat(d3.format('~s'))).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').attr('stroke', 'var(--cds-chart-grid)'));
+  svg.append('g').selectAll('text').data(rows).join('text').attr('x', m.l - 6).attr('y', (_, i) => y(i) + y.bandwidth() / 2).attr('dy', '0.35em').attr('text-anchor', 'end').text(label);
+  const tip = document.createElement('div'); tip.className = 'tip'; el.appendChild(tip);
+  const sub = d3.scaleBand().domain(series).range([0, y.bandwidth()]).padding(0.1);
+  series.forEach((s, k) => {
+    const g = svg.append('g');
+    g.selectAll('rect').data(rows).join('rect').attr('x', m.l).attr('y', (_, i) => y(i) + sub(s)).attr('height', sub.bandwidth()).attr('width', (r) => Math.max(0, x(+r[s]) - m.l)).style('fill', dash.colors[k])
+      .on('pointermove', (ev, r) => { const [px, py] = d3.pointer(ev, el); tip.textContent = opts.tip(r, s); tip.style.display = 'block'; tip.style.left = Math.min(px + 12, W - 250) + 'px'; tip.style.top = (py + 12) + 'px'; })
+      .on('pointerleave', () => { tip.style.display = 'none'; });
+    g.selectAll('text').data(rows).join('text').attr('x', (r) => x(+r[s]) + 4).attr('y', (_, i) => y(i) + sub(s) + sub.bandwidth() / 2).attr('dy', '0.35em').text((r) => atrFmt(+r[s]));
+  });
+}
+dash.draw('afi-chart', (el) => {
+  const d = dash.data('by_chapter');
+  if (d.status !== 'ok') { el.textContent = d.status === 'error' ? 'Could not load this chart.' : '—'; return; }
+  const rows = d.data.slice().sort((a, b) => b.fault_isolation_atr72 - a.fault_isolation_atr72).slice(0, 12);
+  hbars(el, rows, (r) => r.chapter + ' ' + r.system, ['fault_isolation_atr72', 'wiring_links_atr72'], {aria: 'Bar chart of ATR 72 fault isolation procedures and wiring links by ATA chapter, top 12 chapters', tip: (r, s) => `ATA ${r.chapter} ${r.system}: ${atrFmt(+r[s])} ${s.startsWith('fault') ? 'fault isolation procedures' : 'wiring links'}`});
+});
+dash.draw('types-chart', (el) => {
+  const d = dash.data('task_types');
+  if (d.status !== 'ok') { el.textContent = d.status === 'error' ? 'Could not load this chart.' : '—'; return; }
+  hbars(el, d.data, (r) => r.task_type, ['procedures'], {aria: 'Bar chart of ATR 72 maintenance procedures by task type', tip: (r) => `${r.task_type} (${r.info_code}): ${atrFmt(+r.procedures)} procedures`});
+});
+</script>

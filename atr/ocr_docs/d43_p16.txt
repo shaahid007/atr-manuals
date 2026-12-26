@@ -1,0 +1,46 @@
+THALES
+
+Service Information Letter
+(3) Upload of flight warning main configuration file (FWMCF) and, only for STD3,
+Customized Normal Check List file (FWALCF)
+
+NOTES: CPMTFB1= CPM1 (1TF1A1), CPMTB2= CPM2 (1TF2A1), SWMPTFA1 =
+SWM1 (1TF1S1), SWPTFA2 = SWM2 (1TF2S1)
+
+For aircraft equipped with Avionic Suite Standard3, it is necessary to
+download in first time, Flight Warning Main Configuration File (FWMCF) and
+after, if necessary, Customized Normal Check List File (FWALCF), created by
+airline on COL.
+
+- Insert the CD with flight warning main configuration file (FWMCF) or, only for STD3,
+Customized Normal Check List File (FWALCF)
+
+- Click on "CAC" on the "PMAT Menu"
+screen.
+
+NOTE: If the laptop is not connected
+to the avionic network the
+following message is
+displayed: “Network cable is
+not connected”. Click on “OK"
+to exit.
+
+- Click on "DATALOADING* on “CAC
+MENU" screen.
+
+- Click on "START UPLOAD" for target
+CPM1 or CPM2.
+
+NOTES: The two CPM modules can be
+uploaded simultaneously.
+
+If SWM1 (PTFA1) is empty,
+only SWM1PTFA1 appears on
+the menu.
+
+Date: NOV 05/2012 THAV/SIL-1 335
+
+Issue: 05 - AUG 11/2021 Page: 14
+
+© THALES AVS FRANCE SAS
+

@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  clinical, workshop-precise: an engineer's tool, not a brochure
+   IDEA   a light table: the ATR sheet as printed paper, traced with highlighters
+   PICTURE the original drawing itself, live: tap a wire and the whole net lights up
+   COLOUR paper white + ink; highlighter yellow = selected, live orange = powered, blue = ground
+   TYPE   Barlow for the UI, IBM Plex Mono for FINs, pins and wire numbers (the drawing's own monospace)
+   LAYOUT drawing left / panel right; on a phone the drawing on top and the panel below */
+:root{color-scheme:light dark;--bg:light-dark(#e9ecef,#0f1214);--panel:light-dark(#ffffff,#181c1f);--ink:light-dark(#14171a,#e7eaec);--mute:light-dark(#5d656d,#9aa3ab);--line:light-dark(#d5dade,#2b3136);--chip:light-dark(#f1f3f5,#22282c);--sel:#ffd400;--live:#ff4d1a;--gnd:#2f7bff;--atr:light-dark(#0b7a6e,#3cc4b0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+.m{font-family:"IBM Plex Mono",ui-monospace,monospace}
+button,input{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;padding:12px max(2vw,12px);background:var(--panel);border-bottom:1px solid var(--line)}
+header h1{font-size:22px;line-height:1.1;margin:0;font-weight:700}
+header .sub{color:var(--mute);font-size:14px}
+.search{position:relative;flex:1 1 260px;max-width:460px;margin-left:auto}
+.search input{width:100%;height:44px;border:1px solid var(--line);border-radius:10px;padding:0 14px;background:var(--bg);font-size:16px}
+.search input:focus{outline:2px solid var(--ink);outline-offset:1px}
+#res{position:absolute;z-index:20;left:0;right:0;top:48px;background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 30px #0003;max-height:60vh;overflow:auto;display:none}
+#res button{display:block;width:100%;text-align:left;border:0;background:none;padding:10px 14px;min-height:44px;cursor:pointer;border-bottom:1px solid var(--line)}
+#res button:hover,#res button:focus{background:var(--chip)}
+#res small{color:var(--mute)}
+</style>
+<header>
+  <div>
+    <h1 id="ttl">Wiring diagram</h1>
+    <div class="sub" id="sub"></div>
+  </div>
+  <div class="search"><input id="q" type="search" placeholder="Search FIN, wire, part number, diagram ref…" autocomplete="off" aria-label="Search"><div id="res" role="listbox"></div></div>
+</header>
+
+<style>
+.app{display:grid;grid-template-columns:minmax(0,1fr) 400px;height:calc(100dvh - 70px);min-height:520px}
+.stage{position:relative;overflow:hidden;background:var(--bg);touch-action:none}
+#dwg{position:absolute;inset:0;width:100%;height:100%;cursor:grab;user-select:none}
+#dwg.drag{cursor:grabbing}
+.paper{filter:drop-shadow(0 2px 10px #0002)}
+.hit polyline{fill:none;stroke:transparent;stroke-width:16px;vector-effect:non-scaling-stroke;cursor:pointer;pointer-events:stroke}
+.hit rect{fill:transparent;cursor:pointer}
+.lay polyline{fill:none;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.sel polyline{stroke:var(--sel);stroke-width:9px;opacity:.85}
+.live polyline{stroke:var(--live);stroke-width:5px;opacity:.75}
+.gnd polyline{stroke:var(--gnd);stroke-width:5px;opacity:.6}
+.lay rect{fill:var(--sel);opacity:.35;pointer-events:none}
+.tools{position:absolute;right:12px;bottom:12px;display:flex;flex-direction:column;gap:8px}
+.tools button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--panel);font-size:20px;cursor:pointer;box-shadow:0 2px 8px #0002}
+.tools button:focus-visible{outline:2px solid var(--ink)}
+.mode{position:absolute;left:12px;top:12px;display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel);box-shadow:0 2px 8px #0002;z-index:2}
+.mode button{min-height:40px;padding:0 14px;border:0;background:none;cursor:pointer;font-weight:600;color:var(--mute)}
+.mode button[aria-pressed=true]{background:var(--ink);color:var(--panel)}
+#rdw{position:absolute;inset:0;width:100%;height:100%;cursor:grab;user-select:none;display:none}
+#rdw .ink polyline,#rdw .ink path,#rdw .sym{fill:none;stroke:#15171a;stroke-width:1.4px;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+#rdw .ul{fill:none;stroke:transparent;stroke-width:9px;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}
+#rdw .ul.sel{stroke:var(--sel);opacity:.9}#rdw .ul.live{stroke:var(--live);opacity:.8}#rdw .ul.gnd{stroke:var(--gnd);opacity:.6}
+#rdw .ul.sel.live{stroke:var(--sel)}
+#rdw .bx{fill:#fff;stroke:#15171a;stroke-width:1.4px;vector-effect:non-scaling-stroke}
+#rdw .node.on .bx{stroke:#b38f00;stroke-width:3px;fill:#fffbe0}
+#rdw .fill{fill:#15171a;stroke:none}
+#rdw .stud{fill:#fff;stroke:#15171a;stroke-width:1.2px;vector-effect:non-scaling-stroke}
+#rdw text{font:11px "IBM Plex Mono",ui-monospace,monospace;fill:#15171a}
+#rdw .fin{font-weight:600;font-size:12.5px}#rdw .desc{fill:#5d656d;font-size:10.5px;font-family:Barlow,system-ui,sans-serif}
+#rdw .pin{font-size:10px;fill:#3b4249}#rdw .wl{font-size:11px;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round;font-weight:500}
+#rdw .ref path{fill:#eef2f6;stroke:#5d656d;stroke-width:1px;vector-effect:non-scaling-stroke}#rdw .ref text{fill:#14171a}
+#rdw .hitw polyline{fill:none;stroke:transparent;stroke-width:16px;vector-effect:non-scaling-stroke;pointer-events:stroke;cursor:pointer}
+#rdw .node{cursor:pointer}#rdw .ttl{font:600 13px Barlow,system-ui,sans-serif;fill:#5d656d}
+.hint{position:absolute;left:12px;bottom:12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:13px;color:var(--mute);max-width:70%}
+@media(max-width:860px){.app{grid-template-columns:1fr;height:auto}.stage{height:58vh;min-height:340px}}
+</style>
+<div class="app">
+  <div class="stage" id="stage">
+    <div class="mode" role="group" aria-label="View"><button id="mR" aria-pressed="true">Redrawn</button><button id="mO" aria-pressed="false">Original</button></div>
+    <svg id="rdw" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet"><rect id="rbg" fill="#fff"/><g id="Rall"></g></svg>
+    <svg id="dwg" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+      <g class="paper"><rect id="sheetbg" fill="#fff"/><image id="img" preserveAspectRatio="none"/></g>
+      <g class="lay gnd" id="Lgnd"></g><g class="lay live" id="Llive"></g><g class="lay sel" id="Lsel"></g>
+      <g class="hit" id="Lhit"></g>
+    </svg>
+    <div class="tools"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zfit" aria-label="Fit sheet">⤢</button></div>
+    <div class="hint" id="hint">Tap a wire to trace its whole net. Tap a component for its parts.</div>
+  </div>
+
+<style>
+aside{background:var(--panel);border-left:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden}
+.tabs{display:flex;border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs button{flex:1 0 auto;min-height:48px;padding:0 14px;border:0;background:none;cursor:pointer;font-weight:600;color:var(--mute);border-bottom:3px solid transparent}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--ink)}
+.pane{padding:16px;overflow:auto;flex:1}
+.pane h2{font-size:24px;line-height:1.1;margin:0 0 4px}
+.pane h3{font-size:13px;color:var(--mute);font-weight:600;margin:18px 0 6px}
+.muted{color:var(--mute);font-size:14px}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--chip);border-radius:8px;padding:4px 9px;margin:0 6px 6px 0;font-size:14px;cursor:pointer;min-height:32px}
+.chip:hover{border-color:var(--ink)}
+.chip.ref::before{content:"↗";color:var(--mute)}
+.b{font-size:11px;font-weight:700;border-radius:5px;padding:1px 6px;white-space:nowrap}
+.b.atr{background:color-mix(in srgb,var(--atr) 16%,transparent);color:var(--atr)}
+.b.auto{background:var(--chip);color:var(--mute)}
+.row{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row:last-child{border-bottom:0}
+.card{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;cursor:pointer;background:var(--panel)}
+.card:hover,.card.on{border-color:var(--ink)}
+.card.lv{box-shadow:inset 4px 0 0 var(--live)}.card.gd{box-shadow:inset 4px 0 0 var(--gnd)}
+.dev{display:flex;align-items:center;gap:8px;margin:-2px 0 8px 18px;padding-left:12px;border-left:2px dashed var(--line);font-size:14px;color:var(--mute);min-height:30px}
+.sw{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.tg{min-width:104px;min-height:40px;border-radius:999px;border:1px solid var(--line);background:var(--chip);cursor:pointer;font-weight:600}
+.tg.on{background:var(--live);border-color:var(--live);color:#fff}
+.tg.cl{background:var(--ink);color:var(--panel)}
+.big{font-size:15px}
+details{margin-top:14px}summary{cursor:pointer;color:var(--mute);font-size:14px;min-height:32px}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{text-align:left;padding:6px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+@media(max-width:860px){aside{border-left:0;border-top:1px solid var(--line)}.pane{max-height:none}}
+</style>
+  <aside>
+    <div class="tabs" role="tablist">
+      <button role="tab" data-t="trace" aria-selected="true">Trace</button>
+      <button role="tab" data-t="circuit" aria-selected="false">Circuit</button>
+      <button role="tab" data-t="wires" aria-selected="false">Wires</button>
+      <button role="tab" data-t="sim" aria-selected="false">Simulate</button>
+      <button role="tab" data-t="parts" aria-selected="false">Parts</button>
+      <button role="tab" data-t="about" aria-selected="false">Sheet</button>
+    </div>
+    <div class="pane" id="pane"></div>
+  </aside>
+</div>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const IMG = '__IMG__';
+const ORIGINAL_URL = '';   // e.g. 'https://…/dm/{dmc}' once the link format is known
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const C = Object.fromEntries(D.components.map(c => [c.id, c]));
+const T = Object.fromEntries(D.terminals.map(t => [t.id, t]));
+const N = Object.fromEntries(D.nets.map(n => [n.id, n]));
+const dm = D.data_modules[0] || {};
+const TYPE = {battery:'Battery',shunt:'Shunt',contactor:'Contactor',relay:'Relay',busbar:'Busbar',terminal_block:'Terminal block',ground:'Ground',panel:'Panel',cb:'Circuit breaker',item:'Item'};
+const pre = D.wire_prefix;
+
+$('#ttl').textContent = `${dm.title || ''} ${dm.info || 'Wiring diagram'}`.trim();
+$('#sub').textContent = `${D.aircraft} · AWD ${dm.dmc || ''} · ${D.icn}`;
+document.title = `${dm.title || ''} ${dm.info || ''}`.trim() || 'Wiring diagram';
+
+// ---------------------------------------------------------------- pan & zoom (one per view)
+function panzoom(svg, box){
+  let view = {}; let moved = 0;
+  const set = () => svg.setAttribute('viewBox', `${view.x} ${view.y} ${view.w} ${view.h}`);
+  const fit = () => { view = {x: box[0] - 8, y: box[1] - 8, w: box[2] + 16, h: box[3] + 16}; set(); };
+  const pt = (cx, cy) => { const r = svg.getBoundingClientRect(), s = Math.max(view.w / r.width, view.h / r.height);
+    const ox = view.x + (view.w - r.width * s) / 2, oy = view.y + (view.h - r.height * s) / 2;
+    return [ox + (cx - r.left) * s, oy + (cy - r.top) * s, s]; };
+  const zoomAt = (f, cx, cy) => { const [x, y] = pt(cx, cy); view.x = x - (x - view.x) * f; view.y = y - (y - view.y) * f;
+    view.w *= f; view.h *= f; if (view.w > box[2] * 3) { fit(); return; } const mn = box[2] / 60; if (view.w < mn) { view.h *= mn / view.w; view.w = mn; } set(); };
+  const zoomTo = (b, pad) => { const r = svg.getBoundingClientRect(); const a = r.width / Math.max(1, r.height);
+    let w = b[2] + pad * 2, h = b[3] + pad * 2; if (w / h < a) w = h * a; else h = w / a;
+    view = {x: b[0] + b[2] / 2 - w / 2, y: b[1] + b[3] / 2 - h / 2, w, h}; set(); };
+  svg.addEventListener('wheel', e => { e.preventDefault(); zoomAt(Math.exp(e.deltaY * 0.0015), e.clientX, e.clientY); }, {passive: false});
+  const ptrs = new Map(); let pinch = null;
+  svg.addEventListener('pointerdown', e => { ptrs.set(e.pointerId, [e.clientX, e.clientY]); moved = 0; svg.classList.add('drag');
+    if (ptrs.size === 2) { const [a, b] = [...ptrs.values()]; pinch = Math.hypot(a[0] - b[0], a[1] - b[1]); } });
+  svg.addEventListener('pointermove', e => { if (!ptrs.has(e.pointerId)) return; const p = ptrs.get(e.pointerId);
+    if (ptrs.size === 1) { const [, , s] = pt(0, 0); view.x -= (e.clientX - p[0]) * s; view.y -= (e.clientY - p[1]) * s; set(); }
+    moved += Math.abs(e.clientX - p[0]) + Math.abs(e.clientY - p[1]); ptrs.set(e.pointerId, [e.clientX, e.clientY]);
+    if (ptrs.size === 2 && pinch) { const [a, b] = [...ptrs.values()]; const d = Math.hypot(a[0] - b[0], a[1] - b[1]);
+      zoomAt(pinch / d, (a[0] + b[0]) / 2, (a[1] + b[1]) / 2); pinch = d; } });
+  const up = e => { ptrs.delete(e.pointerId); if (ptrs.size < 2) pinch = null; if (!ptrs.size) svg.classList.remove('drag'); };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+  fit();
+  return {fit, zoomAt, zoomTo, center: f => { const r = svg.getBoundingClientRect(); zoomAt(f, r.left + r.width / 2, r.top + r.height / 2); }, moved: () => moved};
+}
+const svg = $('#dwg'), VB = D.viewbox, IW = D.size_px[0] / D.scale, IH = D.size_px[1] / D.scale;
+const img = $('#img'); img.setAttribute('href', IMG); img.setAttribute('width', IW); img.setAttribute('height', IH);
+const bg = $('#sheetbg'); bg.setAttribute('width', IW); bg.setAttribute('height', IH);
+const PO = panzoom(svg, [0, 0, VB[2], VB[3]]);
+const LY = D.layout, rsvg = $('#rdw');
+$('#rbg').setAttribute('x', -40); $('#rbg').setAttribute('y', -40); $('#rbg').setAttribute('width', LY.width + 80); $('#rbg').setAttribute('height', LY.height + 80);
+const PR = panzoom(rsvg, [0, 0, LY.width, LY.height + 12]);
+let mode = 'R';
+const PZ = () => mode === 'R' ? PR : PO;
+function setMode(m){ mode = m; rsvg.style.display = m === 'R' ? 'block' : 'none'; svg.style.display = m === 'O' ? 'block' : 'none';
+  $('#mR').setAttribute('aria-pressed', m === 'R'); $('#mO').setAttribute('aria-pressed', m === 'O'); if (sel) paintSel(true); }
+$('#mR').onclick = () => setMode('R'); $('#mO').onclick = () => setMode('O');
+$('#zin').onclick = () => PZ().center(0.7); $('#zout').onclick = () => PZ().center(1.4); $('#zfit').onclick = () => PZ().fit();
+
+const polys = n => n.paths.map(p => `<polyline points="${p.map(q => q.join(',')).join(' ')}"/>`).join('');
+const netBox = n => { let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+  n.paths.forEach(p => p.forEach(([x, y]) => { x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y); }));
+  return [x0, y0, x1 - x0, y1 - y0]; };
+$('#Lhit').innerHTML = D.nets.map(n => `<g data-n="${n.id}">${polys(n)}</g>`).join('') +
+  D.components.map(c => [c.label, c.box].filter(Boolean).map(b => `<rect data-c="${c.id}" x="${b[0]}" y="${b[1]}" width="${b[2]}" height="${b[3]}"/>`).join('')).join('');
+$('#Lhit').addEventListener('click', e => { if (PO.moved() > 8) return; const g = e.target.closest('[data-n]'), r = e.target.closest('[data-c]');
+  if (r) select({c: +r.dataset.c}); else if (g) select({n: +g.dataset.n}); });
+
+// ---------------------------------------------------------------- redrawn view (ATR symbol shapes, engine layout)
+const DEV = {}; D.devices.forEach(d => (DEV[d.comp] ||= []).push(d));
+const TB = Object.fromEntries(D.terminals.map(t => [`t${t.id}`, t]));
+const ptsOf = e => e.pts.map(p => p.map(v => v.toFixed(1)).join(',')).join(' ');
+function symbol(n){
+  const w = n.w, h = n.h, P = n.ports, s = [];
+  const pin = p => { if (!p.pin || n.kind === 'cb' || n.kind === 'busbar' || n.kind === 'ground') return '';
+    const x = p.side === 'WEST' ? p.x + 6 : p.side === 'EAST' ? p.x - 6 : p.x, y = p.side === 'NORTH' ? p.y + 13 : p.side === 'SOUTH' ? p.y - 5 : p.y + 3.5;
+    return `<text class="pin" x="${x}" y="${y}" text-anchor="${p.side === 'WEST' ? 'start' : p.side === 'EAST' ? 'end' : 'middle'}">${esc(p.pin)}</text>`; };
+  const stud = p => `<circle class="stud" cx="${p.x}" cy="${p.y}" r="2.6"/>`;
+  const devs = DEV[n.comp] || [];
+  const state = d => simOn ? sim.dev[d.id] : d.normal === 'closed';
+  if (n.kind === 'busbar') return `<rect class="fill" x="2" y="0" width="6" height="${h}"/>`;
+  if (n.kind === 'ground') return `<path class="sym" d="M0 9H12M12 0V18M16 3V15M20 6V12"/>`;
+  if (n.kind === 'cb') { const d = devs[0], on = d ? state(d) : true;
+    return `<path class="sym" d="M0 15H9M55 15H64"/><circle class="stud" cx="12" cy="15" r="3"/><circle class="stud" cx="52" cy="15" r="3"/>` +
+      (on ? `<path class="sym" d="M14 13Q32 0 50 13M32 6V-2M26 -2H38"/>` : `<path class="sym" d="M14 12Q32 -8 50 12M32 -1V-9M26 -9H38" stroke-dasharray="3 2"/><text class="pin" x="32" y="30" text-anchor="middle">OUT</text>`) +
+      (d && d.rating ? `<text class="pin" x="32" y="${on ? 29 : 40}" text-anchor="middle">${esc(d.rating)}</text>` : '') + `<text class="pin" x="2" y="10">1</text><text class="pin" x="62" y="10" text-anchor="end">2</text>`; }
+  s.push(`<rect class="bx" x="0" y="0" width="${w}" height="${h}" rx="${n.kind === 'terminal_block' ? 6 : 1}"/>`);
+  if (n.kind === 'terminal_block') {
+    const rows = [...new Set(P.map(p => p.pin))].filter(Boolean).sort((a, b) => +a - +b);
+    rows.forEach((r, i) => { const y = 22 + i * 34; s.push(`<rect class="bx" x="8" y="${y - 9}" width="${w - 16}" height="18" rx="9"/><text class="pin" x="${w / 2}" y="${y + 3.5}" text-anchor="middle">${esc(r)}</text>`); });
+    const rowOf = id => { const p = P.find(q => q.id === id); return p ? rows.indexOf(p.pin) : -1; };
+    (LY.straps || []).forEach(([a, b]) => { const i = rowOf(a), j = rowOf(b); if (i < 0 || j < 0) return;
+      const y0 = 22 + Math.min(i, j) * 34 + 9, y1 = 22 + Math.max(i, j) * 34 - 9; s.push(`<rect class="fill" x="${w / 2 - 3}" y="${y0}" width="6" height="${y1 - y0}"/>`); });
+  }
+  if (n.kind === 'battery') { const cx = w / 2 - 10, cy = h / 2;
+    s.push(`<path class="sym" d="M${cx - 10} ${cy - 14}V${cy + 14}M${cx - 2} ${cy - 7}V${cy + 7}M${cx + 6} ${cy - 14}V${cy + 14}M${cx + 14} ${cy - 7}V${cy + 7}"/>`); }
+  if (n.kind === 'shunt') { const W_ = P.find(p => p.side === 'WEST'), E_ = P.find(p => p.side === 'EAST');
+    if (W_ && E_) { const y = W_.y, a = W_.x + 18, b = E_.x - 18, st = (b - a) / 8; let d = `M${W_.x} ${y}H${a}`;
+      for (let i = 0; i < 8; i++) d += `L${a + st * (i + .5)} ${y + (i % 2 ? 6 : -6)}`; s.push(`<path class="sym" d="${d}L${b} ${y}H${E_.x}"/>`); } }
+  devs.filter(d => d.kind === 'contact').forEach(d => {
+    const ps = P.filter(p => d.nets.includes(TB[p.id] && TB[p.id].net));
+    const a = ps.find(p => p.side === 'WEST') || ps[0], b = ps.find(p => p !== a);
+    if (!a || !b) return; const y = a.y, m = w / 2, on = state(d);
+    s.push(`<path class="sym" d="M${a.x} ${y}H${m - 16}M${m + 16} ${y}H${b.x}${b.y !== y ? `V${b.y}` : ''}"/>`);
+    s.push(`<path class="fill" d="M${m - 22} ${y}l6 -9l6 9Z"/><path class="fill" d="M${m + 10} ${y}l6 -9l6 9Z"/>`);
+    s.push(on ? `<path class="sym" d="M${m - 16} ${y - 9}H${m + 16}" stroke-width="2.2"/>` : `<path class="sym" d="M${m - 18} ${y - 16}H${m + 18}"/>`);
+    const coil = P.find(p => p.pin === '-' || /^X\d$/.test(p.pin || ''));
+    if (coil) { const cy = coil.y, cx = m; s.push(`<path class="sym" d="M${cx} ${y - (on ? 9 : 16)}V${cy - 8}" stroke-dasharray="4 3"/>`);
+      s.push(`<path class="sym" d="M${cx - 9} ${cy}a3 3 0 0 1 6 0a3 3 0 0 1 6 0a3 3 0 0 1 6 0M${coil.side === 'WEST' ? `${coil.x} ${cy}H${cx - 9}` : `${cx + 9} ${cy}H${coil.x}`}"/>`); }
+  });
+  P.forEach(p => { s.push(stud(p)); s.push(pin(p)); });
+  return s.join('');
+}
+function drawR(){
+  const wires = LY.edges.filter(e => e.kind !== 'strap');
+  const o = [];
+  o.push(`<text class="ttl" x="0" y="${LY.height + 4}">Redrawn by the engine from AWD ${esc(dm.dmc || '')}. A derived view: check the original before work.</text>`);
+  o.push(`<g id="Rul">${wires.map(e => `<polyline class="ul" data-n="${e.net}" points="${ptsOf(e)}"/>`).join('')}</g>`);
+  o.push(`<g class="ink">${wires.map(e => `<polyline points="${ptsOf(e)}"/>`).join('')}${wires.flatMap(e => e.junctions).map(j => `<circle class="fill" cx="${j[0]}" cy="${j[1]}" r="3"/>`).join('')}</g>`);
+  LY.nodes.forEach(n => {
+    if (n.kind === 'junction') { o.push(`<circle class="fill" cx="${n.x + 3}" cy="${n.y + 3}" r="3"/>`); return; }
+    if (n.kind === 'ref') { o.push(`<g class="ref chip-ref" data-q="${esc(n.text)}" transform="translate(${n.x},${n.y})" style="cursor:pointer"><path d="M0 0H${n.w - 8}L${n.w} 10L${n.w - 8} 20H0Z"/><text x="6" y="14">${esc(n.text)}</text></g>`); return; }
+    const lab = n.label ? n.label.text.split('\n') : [];
+    o.push(`<g class="node ${sel && sel.c === n.comp ? 'on' : ''}" data-c="${n.comp}" transform="translate(${n.x},${n.y})">${symbol(n)}` +
+      (lab.length ? `<text class="fin" x="${n.label.x}" y="${n.label.y + 12}">${esc(lab[0])}</text>${lab[1] ? `<text class="desc" x="${n.label.x}" y="${n.label.y + 25}">${esc(lab[1])}</text>` : ''}` : '') + `</g>`);
+  });
+  wires.forEach(e => { if (e.label) { const tg = (N[e.net] && N[e.net].tags || []).join(', ');
+    o.push(`<text class="wl" x="${e.label.x + 4}" y="${e.label.y + 11}">${esc(e.label.text)}${tg ? ` <tspan class="desc">(${esc(tg)})</tspan>` : ''}</text>`); } });
+  o.push(`<g class="hitw">${wires.map(e => `<polyline data-n="${e.net}" points="${ptsOf(e)}"/>`).join('')}</g>`);
+  $('#Rall').innerHTML = o.join('');
+  paintR();
+}
+function paintR(){
+  document.querySelectorAll('#Rul .ul').forEach(p => { const n = +p.dataset.n;
+    p.classList.toggle('sel', !!sel && sel.n === n || !!sel && sel.c != null && C[sel.c].terms.some(t => T[t].net === n));
+    p.classList.toggle('live', simOn && E.live.has(n)); p.classList.toggle('gnd', simOn && E.gnd.has(n) && !E.live.has(n)); });
+}
+rsvg.addEventListener('click', e => { if (PR.moved() > 8) return;
+  const r = e.target.closest('[data-q]'); if (r) { $('#q').value = r.dataset.q; search(); return; }
+  const c = e.target.closest('[data-c]'); if (c) { select({c: +c.dataset.c}); return; }
+  const n = e.target.closest('[data-n]'); if (n) select({n: +n.dataset.n}); });
+const rBox = ids => { let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9; ids.forEach(([a, b, c, d]) => { x0 = Math.min(x0, a); y0 = Math.min(y0, b); x1 = Math.max(x1, c); y1 = Math.max(y1, d); }); return [x0, y0, x1 - x0, y1 - y0]; };
+function rNetBox(n){ const bs = []; LY.edges.filter(e => e.net === n).forEach(e => e.pts.forEach(p => bs.push([p[0], p[1], p[0], p[1]]))); return bs.length ? rBox(bs) : null; }
+
+// ---------------------------------------------------------------- naming helpers
+const wireTxt = n => n.wires.length ? n.wires.join(', ') : '';
+const netName = n => n.wires.length ? `Wire ${n.wires.join(' / ')}` : n.busbars.length ? `Busbar ${n.busbars.join(', ')}` :
+  n.refs.length ? `To ${n.refs[0]}${n.refs.length > 1 ? ' +' + (n.refs.length - 1) : ''}` :
+  n.terms.length ? n.terms.map(i => T[i].fin + (T[i].pin ? ' ' + T[i].pin : '')).join(' / ') : `Net ${n.id}`;
+const termTxt = t => `${t.fin}${t.pin ? ' · pin ' + t.pin : ''}`;
+const badge = c => `<span class="b ${c === 'atr' || c === 'atr-via-ref' ? 'atr' : 'auto'}">${c === 'atr' ? 'ATR data' : c === 'atr-via-ref' ? 'ATR via ref' : 'Read'}</span>`;
+const devOf = n => D.devices.filter(d => d.nets.includes(n));
+
+// ---------------------------------------------------------------- simulation state
+const sim = {src: Object.fromEntries(D.sources.map(s => [s.fin, true])), dev: Object.fromEntries(D.devices.map(d => [d.id, d.normal === 'closed']))};
+function energise(){
+  const adj = {}; const link = (a, b) => { (adj[a] ||= []).push(b); (adj[b] ||= []).push(a); };
+  D.devices.forEach(d => { if (sim.dev[d.id] && d.nets[0] != null && d.nets[1] != null) link(d.nets[0], d.nets[1]); });
+  const flood = seeds => { const s = new Set(seeds), q = [...seeds]; while (q.length) { const n = q.pop(); (adj[n] || []).forEach(m => { if (!s.has(m)) { s.add(m); q.push(m); } }); } return s; };
+  return {live: flood(D.sources.filter(s => sim.src[s.fin]).map(s => s.net)), gnd: flood(D.grounds)};
+}
+let E = energise(), simOn = false;
+function paintSim(){ E = energise(); $('#Llive').innerHTML = simOn ? D.nets.filter(n => E.live.has(n.id)).map(polys).join('') : '';
+  $('#Lgnd').innerHTML = simOn ? D.nets.filter(n => E.gnd.has(n.id) && !E.live.has(n.id)).map(polys).join('') : ''; drawR(); }
+
+// ---------------------------------------------------------------- selection
+let sel = null, tab = 'trace';
+function select(s, zoom = false){ sel = s; paintSel(zoom); $('#hint').style.display = 'none'; show('trace'); }
+function paintSel(zoom){
+  const s = sel; if (!s) return;
+  if (s.n != null) { const n = N[s.n]; $('#Lsel').innerHTML = polys(n);
+    if (zoom) { if (mode === 'O') PO.zoomTo(netBox(n), 40); else { const b = rNetBox(n.id); if (b) PR.zoomTo(b, 60); } } }
+  else if (s.c != null) { const c = C[s.c]; const b = c.box || c.label; $('#Lsel').innerHTML = `<rect x="${b[0] - 2}" y="${b[1] - 2}" width="${b[2] + 4}" height="${b[3] + 4}"/>` +
+      c.terms.map(t => T[t].net != null ? polys(N[T[t].net]) : '').join('');
+    if (zoom) { if (mode === 'O') PO.zoomTo(b, 60); else { const nd = LY.nodes.find(x => x.comp === s.c); if (nd) PR.zoomTo([nd.x, nd.y - 30, nd.w, nd.h + 30], 90); } } }
+  document.querySelectorAll('#Rall .node').forEach(g => g.classList.toggle('on', s.c != null && +g.dataset.c === s.c));
+  paintR();
+}
+
+function netView(n){
+  const ts = n.terms.map(i => T[i]);
+  const devs = devOf(n.id);
+  return `<h2 class="m">${esc(netName(n))}</h2>
+  <div class="muted">${pre && n.wires.length ? `Full ID ${n.wires.map(w => esc(pre + '-' + w.padStart(4, '0'))).join(', ')}${D.default_gauge ? ' · gauge ' + esc(D.default_gauge) + ' unless marked' : ''} · ` : ''}${n.tags && n.tags.length ? 'Tagged ' + esc(n.tags.join(', ')) + ' on the drawing · ' : ''}${n.cables.length ? 'Cable ' + esc(n.cables.join(', ')) + ' · ' : ''}${simOn ? (E.live.has(n.id) ? '<b style="color:var(--live)">Powered</b>' : E.gnd.has(n.id) ? '<b style="color:var(--gnd)">Ground</b>' : 'Not powered') : ''}</div>
+  <h3>Ends on this sheet</h3>
+  ${ts.length ? ts.map(t => `<div class="row"><span class="chip m" data-c="${t.comp}">${esc(termTxt(t))}</span><span class="muted">${esc(TYPE[C[t.comp].type] || '')} ${badge(t.conf)}</span></div>
+     ${t.offsheet.length ? `<div class="muted" style="margin:-4px 0 6px">ATR fault isolation also links ${esc(t.fin)}${t.pin ? ' ' + esc(t.pin) : ''} to ${t.offsheet.map(esc).join(', ')}</div>` : ''}`).join('') : '<div class="muted">No component pin identified.</div>'}
+  ${n.busbars.length ? `<h3>Busbar</h3>${n.busbars.map(b => `<span class="chip m">${esc(b)}</span>`).join('')}` : ''}
+  ${n.refs.length ? `<h3>Continues on other diagrams</h3>${n.refs.map(r => `<span class="chip ref m" data-q="${esc(r)}">${esc(r)}</span>`).join('')}` : ''}
+  ${devs.length ? `<h3>Through a device</h3>${devs.map(d => { const o = d.nets.find(x => x !== n.id); return `<div class="row"><span>${esc(d.fin)} ${esc(d.kind === 'cb' ? 'C/B ' + (d.rating || '') : d.kind)} ${d.pins ? '(' + d.pins.map(esc).join('–') + ')' : ''}</span><span class="chip" data-n="${o}">${o != null && N[o] ? esc(netName(N[o])) : '—'}</span></div>`; }).join('')}` : ''}
+  <details><summary>Where this came from</summary><p class="muted">Traced by the engine from the drawing's lines. A wire number written in a gap of the line joins both sides; a plain crossing does not connect; a dot does. Pins marked ATR data are confirmed by ATR's fault-isolation links.</p></details>`;
+}
+function compView(c){
+  return `<h2 class="m">${esc(c.fin)}</h2>
+  <div class="big">${esc(c.desc || TYPE[c.type] || '')}</div>
+  <div class="muted">${esc(TYPE[c.type] || '')}${c.rating ? ' · ' + esc(c.rating) : ''}${c.panel ? ' · panel ' + esc(c.panel) : ''}${c.zone ? ' · zone ' + esc(c.zone) : ''}</div>
+  <h3>Part numbers (IPD, ${esc(D.aircraft)})</h3>
+  ${c.parts.length ? c.parts.map(p => `<div class="row"><span class="m">${esc(p.pn)}</span><span class="muted">${esc(p.ipd_ref || '')}</span></div>`).join('') : '<div class="muted">Not in the IPD. It may be a panel, a ground point or a drawing note.</div>'}
+  <h3>Pins on this sheet</h3>
+  ${c.terms.length ? c.terms.map(i => { const t = T[i], n = t.net != null ? N[t.net] : null; return `<div class="row"><span class="m">${esc(t.pin || '—')}</span>${n ? `<span class="chip" data-n="${n.id}">${esc(netName(n))}</span>` : '<span class="muted">internal</span>'}</div>`; }).join('') : '<div class="muted">No connections drawn here.</div>'}`;
+}
+function traceView(){ if (!sel) return `<h2>Trace</h2><p class="muted">Tap a wire on the drawing, or search above. Every piece of the net lights up, with its ends, the diagrams it continues on, and the part numbers of what it connects to.</p>
+  <h3>Start from</h3>${D.sources.map(s => `<span class="chip m" data-n="${s.net}">${esc(s.name)}</span>`).join('')}`;
+  return sel.n != null ? netView(N[sel.n]) : compView(C[sel.c]); }
+
+// clean view: walk from each source through devices, net by net
+function circuitView(){
+  const seen = new Set(), out = [];
+  const card = n => `<div class="card ${sel && sel.n === n.id ? 'on' : ''} ${simOn && E.live.has(n.id) ? 'lv' : simOn && E.gnd.has(n.id) ? 'gd' : ''}" data-n="${n.id}">
+     <div class="m" style="font-weight:600">${esc(netName(n))}${n.cables.length ? ' <span class="muted">· ' + esc(n.cables.join(', ')) + '</span>' : ''}</div>
+     <div>${n.terms.map(i => `<span class="chip m" data-c="${T[i].comp}">${esc(termTxt(T[i]))}</span>`).join('')}${n.refs.map(r => `<span class="chip ref m" data-q="${esc(r)}">${esc(r)}</span>`).join('')}</div></div>`;
+  const walk = id => { if (id == null || seen.has(id) || !N[id]) return; seen.add(id); out.push(card(N[id]));
+    devOf(id).forEach(d => { const o = d.nets.find(x => x !== id); if (o == null || seen.has(o)) return;
+      out.push(`<div class="dev">${esc(d.fin)} ${esc(d.kind === 'cb' ? 'C/B ' + (d.rating || '') : d.kind)} · normally ${esc(d.normal)}${simOn ? ' · now ' + (sim.dev[d.id] ? 'closed' : 'open') : ''}</div>`); walk(o); }); };
+  const groups = D.sources.map(s => { out.length = 0; walk(s.net); return `<h3>From ${esc(s.name)}</h3>` + out.join(''); });
+  out.length = 0; D.grounds.forEach(walk); const g = out.length ? `<h3>Ground</h3>` + out.join('') : '';
+  out.length = 0; D.nets.filter(n => !seen.has(n.id)).forEach(walk);
+  return `<h2>Circuit</h2><p class="muted">The sheet rewritten as connections, from each power source through each device. Tap a card to see it on the drawing.</p>${groups.join('')}${g}${out.length ? '<h3>Other connections</h3>' + out.join('') : ''}`;
+}
+function wiresView(){
+  const W = D.wire_list;
+  const row = w => `<tr data-n="${w.net}" style="cursor:pointer"><td class="m">${esc(w.wire || '—')}${w.cable ? `<br><small class="muted">${esc(w.cable)}</small>` : ''}</td><td class="m">${esc(w.frm || '')}</td><td class="m">${esc(w.to || '')}</td></tr>`;
+  const num = W.filter(w => w.wire), other = W.filter(w => !w.wire);
+  return `<h2>Wire list</h2><p class="muted">Every connection on this sheet, from → to. Built by the engine; ATR doesn't publish it as data. Wire IDs take the ${esc(pre || '')} prefix (e.g. ${esc(pre || '')}-0192)${D.default_gauge ? ', gauge ' + esc(D.default_gauge) + ' unless marked' : ''}.</p>
+  <table class="stack"><thead><tr><th>Wire</th><th>From</th><th>To</th></tr></thead><tbody>${num.map(row).join('')}</tbody></table>
+  <h3>Unnumbered links and diagram continuations</h3><table class="stack"><thead><tr><th>Wire</th><th>From</th><th>To</th></tr></thead><tbody>${other.map(row).join('')}</tbody></table>`;
+}
+function simView(){
+  const live = D.nets.filter(n => E.live.has(n.id)).length;
+  return `<h2>Simulate</h2><p class="muted">Switch sources, breakers and contactors. Powered nets turn orange on the drawing, ground nets blue. Coils, logic and voltage drops are not modelled: this is continuity only.</p>
+  <div class="sw"><b>Show on drawing</b><button class="tg ${simOn ? 'on' : ''}" data-sim="show">${simOn ? 'On' : 'Off'}</button></div>
+  <h3>Power sources</h3>${D.sources.map(s => `<div class="sw"><span class="m">${esc(s.name)}</span><button class="tg ${sim.src[s.fin] ? 'on' : ''}" data-src="${esc(s.fin)}">${sim.src[s.fin] ? 'Powered' : 'Off'}</button></div>`).join('')}
+  <h3>Devices</h3>${D.devices.map(d => `<div class="sw"><span><span class="m">${esc(d.fin)}</span> <span class="muted">${esc(d.kind === 'cb' ? 'C/B ' + (d.rating || '') : d.kind)}${d.pins ? ' ' + d.pins.map(esc).join('–') : ''} · normally ${esc(d.normal)}</span></span><button class="tg ${sim.dev[d.id] ? 'cl' : ''}" data-dev="${d.id}">${d.kind === 'cb' ? (sim.dev[d.id] ? 'In' : 'Pulled') : (sim.dev[d.id] ? 'Closed' : 'Open')}</button></div>`).join('')}
+  <div class="sw"><span class="muted">${live} of ${D.nets.length} nets powered</span><button class="tg" data-sim="reset">Reset</button></div>`;
+}
+function partsView(){
+  const rows = D.components.filter(c => c.parts.length).map(c => `<tr data-c="${c.id}" style="cursor:pointer"><td class="m">${esc(c.fin)}</td><td>${esc(c.desc || TYPE[c.type])}</td><td class="m">${c.parts.map(p => esc(p.pn)).join('<br>')}</td></tr>`).join('');
+  return `<h2>Parts on this sheet</h2><p class="muted">From the ${esc(D.aircraft)} IPD by FIN. Check effectivity for the tail before ordering.</p><table><thead><tr><th>FIN</th><th>Item</th><th>P/N</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+function aboutView(){
+  const s = D.stats, fixed = D.labels.filter(l => l.fixed);
+  const ok = D.atr_checks.filter(c => c.status === 'confirmed' || c.status.startsWith('via')).length;
+  return `<h2>${esc(dm.info || 'Sheet')}</h2><div class="muted m">${esc(dm.dmc || '')}<br>${esc(D.icn)}</div>
+  <p>${ORIGINAL_URL ? `<a href="${esc(ORIGINAL_URL.replace('{dmc}', dm.dmc || '').replace('{icn}', D.icn))}">Open the original diagram</a>` : '<span class="muted">Link to the original diagram: not set yet.</span>'}</p>
+  <h3>What the engine read</h3>
+  <div class="row"><span>Labels</span><span class="m">${s.labels}</span></div><div class="row"><span>Components</span><span class="m">${s.components}</span></div>
+  <div class="row"><span>Nets</span><span class="m">${s.nets}</span></div><div class="row"><span>Devices for simulation</span><span class="m">${s.devices}</span></div>
+  <div class="row"><span>ATR fault-isolation links checked</span><span class="m">${ok} agree · ${D.atr_checks.length - ok} go off this sheet</span></div>
+  ${pre ? `<div class="row"><span>Wire ID prefix (sheet note)</span><span class="m">${esc(pre)}</span></div>` : ''}${D.default_gauge ? `<div class="row"><span>Default gauge (sheet note)</span><span class="m">${esc(D.default_gauge)}</span></div>` : ''}
+  <details><summary>Labels the engine corrected (${fixed.length})</summary><table>${fixed.map(l => `<tr><td class="m">${esc(l.raw)}</td><td>→</td><td class="m">${esc(l.text)}</td></tr>`).join('')}</table></details>
+  <details><summary>ATR links checked (${D.atr_checks.length})</summary><table>${D.atr_checks.map(c => `<tr><td class="m">${esc(c.a)} ↔ ${esc(c.b)}</td><td>${esc(c.status)}</td></tr>`).join('')}</table></details>
+  <p class="muted">Confidence: <span class="b auto">Read</span> traced from the drawing · <span class="b atr">ATR data</span> confirmed by the IPD or ATR fault-isolation links. Always check against the original sheet before work.</p>`;
+}
+const VIEWS = {trace: traceView, circuit: circuitView, wires: wiresView, sim: simView, parts: partsView, about: aboutView};
+function show(t){ tab = t; document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.t === t)); $('#pane').innerHTML = VIEWS[t](); }
+document.querySelector('.tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) show(b.dataset.t); });
+$('#pane').addEventListener('click', e => {
+  const hit = e.target.closest('[data-n],[data-c]'), q = e.target.closest('[data-q]');
+  const c = hit && hit.dataset.c != null ? hit : null, n = hit && hit.dataset.n != null ? hit : null;
+  const sv = e.target.closest('[data-sim],[data-src],[data-dev]');
+  if (sv) { if (sv.dataset.sim === 'show') simOn = !simOn;
+    else if (sv.dataset.sim === 'reset') { D.sources.forEach(s => sim.src[s.fin] = true); D.devices.forEach(d => sim.dev[d.id] = d.normal === 'closed'); simOn = true; }
+    else if (sv.dataset.src) { sim.src[sv.dataset.src] = !sim.src[sv.dataset.src]; simOn = true; }
+    else { sim.dev[sv.dataset.dev] = !sim.dev[sv.dataset.dev]; simOn = true; }
+    paintSim(); show('sim'); return; }
+  if (q) { $('#q').value = q.dataset.q; search(); $('#q').focus(); return; }
+  if (c) { select({c: +c.dataset.c}, true); return; }
+  if (n && n.dataset.n !== 'undefined') { select({n: +n.dataset.n}, true); }
+});
+
+// ---------------------------------------------------------------- search
+function search(){
+  const q = $('#q').value.trim().toUpperCase(), box = $('#res');
+  if (!q) { box.style.display = 'none'; return; }
+  const hits = [];
+  D.components.forEach(c => { const pn = c.parts.find(p => p.pn.toUpperCase().includes(q));
+    if (c.fin.toUpperCase().includes(q) || (c.desc || '').toUpperCase().includes(q) || pn) hits.push({t: c.fin, s: (pn ? 'P/N ' + pn.pn + ' · ' : '') + (c.desc || TYPE[c.type]), go: () => select({c: c.id}, true)}); });
+  D.nets.forEach(n => { const k = [...n.wires, ...n.cables, ...n.refs, ...n.busbars].find(w => w.toUpperCase().includes(q) || (pre && (pre + '-' + w.padStart(4, '0')).includes(q)));
+    if (k) hits.push({t: netName(n), s: n.refs.includes(k) ? 'continues on ' + k : 'net with ' + k, go: () => select({n: n.id}, true)});
+    else if ((n.tags || []).some(t => t.toUpperCase().includes(q))) hits.push({t: netName(n), s: 'tagged ' + n.tags.join(', '), go: () => select({n: n.id}, true)}); });
+  box.innerHTML = hits.length ? hits.slice(0, 12).map((h, i) => `<button data-i="${i}"><b class="m">${esc(h.t)}</b><br><small>${esc(h.s)}</small></button>`).join('') :
+    `<button disabled><small>Nothing on this sheet matches “${esc(q)}”. Other sheets come with the full manual set.</small></button>`;
+  box.style.display = 'block'; box._hits = hits;
+}
+$('#q').addEventListener('input', search);
+$('#q').addEventListener('keydown', e => { if (e.key === 'Enter') { const h = $('#res')._hits; if (h && h[0]) { h[0].go(); $('#res').style.display = 'none'; } } if (e.key === 'Escape') $('#res').style.display = 'none'; });
+$('#res').addEventListener('click', e => { const b = e.target.closest('button[data-i]'); if (b) { $('#res')._hits[+b.dataset.i].go(); $('#res').style.display = 'none'; } });
+document.addEventListener('click', e => { if (!e.target.closest('.search')) $('#res').style.display = 'none'; });
+
+drawR(); setMode('R');
+show('trace');
+}
+</script>
+</body>
+</html>

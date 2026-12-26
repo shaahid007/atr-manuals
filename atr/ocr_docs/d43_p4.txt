@@ -1,0 +1,43 @@
+a AAA
+
+THALES
+
+Service Information Letter
+
+The PMAT software suite PNR G2942AAE01 is delivered through PMAT Master
+Software Suite media PNR F1424538 and installed following instructions of
+THAV/SIL-1317.
+
+Only PMAT Software suite PNR G2942AAD01 and PNR G2942AAE01 can be used
+to upload the Customized Normal Check List File (FWALCF).
+
+B. For PMAT Software Suite PNR G2942AAC03
+Before each PMAT operation, Antivirus database of Antivirus software must be updated
+and an Antivirus scan of PMAT laptop must be done. In case of virus detection, the
+antivirus report must be send to ATR and wait ATR answer before continue further
+operation on contaminated PMAT laptop.
+An antivirus scan of Resident Compact Flash must be done before Resident Compact Flash
+update. In case of virus detection, the antivirus report must be send to ATR and wait ATR
+answer before continue further operation on contaminated Resident Compact Flash.
+During Resident Compact Flash update, the antivirus software must be activated.
+
+(1) PMAT Software Suite launching
+
+- Switch on the Laptop.
+
+- Execute «PMAT Softwares link.
+
+- Enter the "Password" and the “Aircraft Eater passmerd
+identification".
+Enter Atreraft Identification
+
+- Click on "OK".
+
+NOTE: Aircraft identification is used to log ae
+
+all dataloading.
+
+Date: NOV 05/2012 THAV/SIL-1335
+
+Issue: 05 - AUG 11/2021 Page: 2
+© THALES AVS FRANCE SAS

@@ -1,0 +1,206 @@
+{
+ "summary": {
+  "records": 30,
+  "tech_defects": 17,
+  "pilot_reports": 4,
+  "servicing": 13,
+  "transfers": 0,
+  "deferred": 1,
+  "period": [
+   "2025-06-16",
+   "2026-11-30"
+  ],
+  "repeat_rate": 0.0,
+  "hold_days": 15
+ },
+ "per_tail": [
+  {
+   "reg": "8Q-IAV",
+   "maint": 13,
+   "pilot": 4,
+   "servicing": 13,
+   "months_in_data": 17.5,
+   "tech_defects_per_month": 1.0
+  }
+ ],
+ "ata_pareto": [
+  {
+   "ata": "20",
+   "ata_name": "Standard practices",
+   "defects": 4,
+   "pilot_reports": 0.0
+  },
+  {
+   "ata": "05",
+   "ata_name": "Time limits / inspections",
+   "defects": 3,
+   "pilot_reports": 2.0
+  },
+  {
+   "ata": "32",
+   "ata_name": "Landing gear",
+   "defects": 2,
+   "pilot_reports": 0.0
+  },
+  {
+   "ata": "12",
+   "ata_name": "Servicing",
+   "defects": 2,
+   "pilot_reports": 0.0
+  },
+  {
+   "ata": "00",
+   "ata_name": "Other",
+   "defects": 1,
+   "pilot_reports": 0.0
+  },
+  {
+   "ata": "21",
+   "ata_name": "Air conditioning",
+   "defects": 1,
+   "pilot_reports": 0.0
+  },
+  {
+   "ata": "25",
+   "ata_name": "Equipment / furnishings",
+   "defects": 1,
+   "pilot_reports": 0.0
+  },
+  {
+   "ata": "30",
+   "ata_name": "Ice & rain protection",
+   "defects": 1,
+   "pilot_reports": 1.0
+  },
+  {
+   "ata": "31",
+   "ata_name": "Indicating / recording",
+   "defects": 1,
+   "pilot_reports": 1.0
+  },
+  {
+   "ata": "34",
+   "ata_name": "Navigation",
+   "defects": 1,
+   "pilot_reports": 0.0
+  }
+ ],
+ "ata_by_tail": [
+  {
+   "ata": "00",
+   "ata_name": "Other",
+   "8Q-IAV": 1
+  },
+  {
+   "ata": "05",
+   "ata_name": "Time limits / inspections",
+   "8Q-IAV": 3
+  },
+  {
+   "ata": "12",
+   "ata_name": "Servicing",
+   "8Q-IAV": 2
+  },
+  {
+   "ata": "20",
+   "ata_name": "Standard practices",
+   "8Q-IAV": 4
+  },
+  {
+   "ata": "21",
+   "ata_name": "Air conditioning",
+   "8Q-IAV": 1
+  },
+  {
+   "ata": "25",
+   "ata_name": "Equipment / furnishings",
+   "8Q-IAV": 1
+  },
+  {
+   "ata": "30",
+   "ata_name": "Ice & rain protection",
+   "8Q-IAV": 1
+  },
+  {
+   "ata": "31",
+   "ata_name": "Indicating / recording",
+   "8Q-IAV": 1
+  },
+  {
+   "ata": "32",
+   "ata_name": "Landing gear",
+   "8Q-IAV": 2
+  },
+  {
+   "ata": "34",
+   "ata_name": "Navigation",
+   "8Q-IAV": 1
+  }
+ ],
+ "fix_effectiveness": [
+  {
+   "fix_type": "Replaced",
+   "times": 11,
+   "held_rate": 1.0
+  },
+  {
+   "fix_type": "No fault found",
+   "times": 3,
+   "held_rate": 1.0
+  },
+  {
+   "fix_type": "Cleaned / reseated connector",
+   "times": 1,
+   "held_rate": 1.0
+  },
+  {
+   "fix_type": "Repaired",
+   "times": 1,
+   "held_rate": 1.0
+  }
+ ],
+ "monthly": [
+  {
+   "m": "2025-06",
+   "8Q-IAV": 2
+  },
+  {
+   "m": "2025-07",
+   "8Q-IAV": 1
+  },
+  {
+   "m": "2025-08",
+   "8Q-IAV": 1
+  },
+  {
+   "m": "2025-09",
+   "8Q-IAV": 1
+  },
+  {
+   "m": "2025-12",
+   "8Q-IAV": 2
+  },
+  {
+   "m": "2026-04",
+   "8Q-IAV": 1
+  },
+  {
+   "m": "2026-07",
+   "8Q-IAV": 1
+  },
+  {
+   "m": "2026-08",
+   "8Q-IAV": 3
+  },
+  {
+   "m": "2026-10",
+   "8Q-IAV": 3
+  },
+  {
+   "m": "2026-11",
+   "8Q-IAV": 2
+  }
+ ],
+ "clusters": [],
+ "chains": []
+}

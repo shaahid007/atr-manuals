@@ -1,0 +1,33 @@
+aya awn waa wmaanma wa aw aw a
+
+THALES
+
+Service Information Letter
+
+(e) Check of installation
+
+After installation, execute the PMAT software shortcut and check if the PMAT
+Starts correctly.
+
+NOTE: The name of the PMAT Software windows shortcut is by default:
+Dataloader
+
+To be sure the Ethernet network is correctly connected:
+
+- Connect the computer with PMAT software to an aircraft with an Ethernet cable
+on the appropriate plug, in upload condition described in Aircraft manual.
+
+- Click on CAC / DATALOADING buttons and verify that targets are detected
+To be sure the Compact Flash reader is working:
+- Connect a RCF into the reader.
+
+- Click on the repository button and verify that the RCF and its content is detected
+into the RCF box.
+
+If issues are detected at this step, please contact your Thales representative for
+troubleshoot.
+
+Date: APR 13/2012 THAV/SIL-1317
+
+Issue: 07 - AUG 11/2021 Page: 39
+@© THALES AVS FRANCE SAS

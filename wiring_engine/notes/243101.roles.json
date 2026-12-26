@@ -1,0 +1,62 @@
+{
+ "21PA": [
+  "MAIN battery",
+  "Nickel-cadmium, 24 V nominal, 43 Ah or 44 Ah (1 hour rate). Powers engine starting on the ground and in flight, and some equipment during normal ground operation. Charged at constant potential from DC BUS 2 in flight. Its thermal switch opens on overtemperature and the MFC then disconnects it from the main bus.",
+  "24-31-XX-01002-04CA"
+ ],
+ "22PA": [
+  "Main battery charge/discharge shunt",
+  "The MFC reads main battery charging current at this CHGE/DCHGE shunt. An open line between the shunt and the MFC opens and locks out the charge contactor; cycling the CHG pushbutton does not reset it.",
+  "24-31-XX-01002-04CA"
+ ],
+ "23PA": [
+  "Main battery charge contactor",
+  "Closed by the MFC (modules 1B and 2B) when the main bus is above 25 V, the CHG pushbutton is ON, no engine start signal is present and BAT selector 7PA is not on OVRD. Opens and locks out on incipient thermal runaway, high charging current, shunt open line or battery overtemperature (above 71 °C), and during engine start. Coil and control on 24-31-13.",
+  "24-31-XX-01002-04CA"
+ ],
+ "3KG": [
+  "Main battery start contactor",
+  "Engine starting contactor fed from the main battery. While it is closed the MFC holds the battery charge contactor open. Coil on 80-11-02.",
+  "24-31-XX-01002-04CA"
+ ],
+ "1PA": [
+  "DC EMER/ESS/STBY bus transfer contactor",
+  "One of the seven transfer contactors. Fed here from DC BUS 1 through 9PA and DC BUS 2 through 8PA; outputs continue on 24-31-12 (ESS bus transfer).",
+  "24-31-XX-01002-04CA"
+ ],
+ "9PA": [
+  "C/B 50 A, DC BUS 1 power supply",
+  "Push-pull breaker in panel 127VU: DC EMER/ESS and STBY bus supply from DC BUS 1 to 1PA.",
+  "sheet"
+ ],
+ "8PA": [
+  "C/B 50 A, DC BUS 2 power supply",
+  "Push-pull breaker in panel 124VU: DC EMER/ESS and STBY bus supply from DC BUS 2 to 1PA.",
+  "sheet"
+ ],
+ "1PP": [
+  "Busbar 28 VDC 1",
+  "DC BUS 1 busbar. Taps to 9PA and to 24-32-01.",
+  "sheet"
+ ],
+ "2PP": [
+  "Busbar 28 VDC 2",
+  "DC BUS 2 busbar. Taps to 8PA and to 24-32-02.",
+  "sheet"
+ ],
+ "9PP": [
+  "Busbar, main battery line",
+  "The battery feeder (wire 1, cable YV200) lands here; it feeds the start contactor 3KG and the shunt 22PA.",
+  "sheet"
+ ],
+ "722VT": [
+  "Terminal strip",
+  "Positions 1, 2 and 3 are linked by shorting links. Wires 180, 181 and 182 from the shunt output land on positions 3, 2 and 1, and each position goes on to three other diagrams.",
+  "sheet"
+ ],
+ "DC2": [
+  "Ground point DC2",
+  "DC power supply and distribution ground, system 2 (930VN, zone 213).",
+  "00-61-05"
+ ]
+}

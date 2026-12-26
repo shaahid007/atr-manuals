@@ -1,0 +1,35 @@
+THALES
+
+Service Information Letter
+
+- Check that the values given in
+“Configuration data” box are
+compliant with the values described in
+documentation. F DESCRIPTION
+
+- If configuration is not correct, check
+the FWMCF or FWALCF media
+reference:
+
+- If it is correct, then try to
+perform again the upload.
+
+- If itis not correct, then procure
+the correct version of media.
+
+NOTES: The flight warning main
+configuration file reference is
+G2869xxyy.
+
+The Customized Normal
+Check List File reference is
+K2630xxyy.
+
+PRINT button, create a PDF
+file of the configuration.
+
+Date: NOV 05/2012 THAV/SIL-1 335
+
+Issue: 05 - AUG 11/2021 Page: 17
+
+© THALES AVS FRANCE SAS

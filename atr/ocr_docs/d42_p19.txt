@@ -1,0 +1,65 @@
+THALES
+
+Service Information Letter
+
+- To be logged as an administrator
+
+NOTE: Mandatory. If the laptop is not launched as administrator the PMAT software
+can not work correctly.
+
+- To have the PMAT Master Software Suite media PNR F1424010.
+
+(b) Specific requirement for windows 10
+By default windows 10 will create automatically indexation files on removable
+drives. This functionality is not compatible with PMAT software and must be
+disabled.
+To do that search and launch the computer policy editor.
+
+NOTE: To obtain editor, click simultaneously on Win touch and R touch. On the
+screen, write gpedit.msc.
+
+In the editor activate the option Computer Configuration \ Administrative \
+
+Templates \ Windows Components \ Search \ Do not allow locations on
+removable drives to be added to libraries:
+
+File ation View Hie
++e oHelint
+0 not alow locaticen on removable eo Sete
+Gerven ten ated to Rimarie Ad prema invent ach location Net contequned
+5, Ade recordin street seas oc dtront Net combed
+(A etep seins. 2 Adem wcdenng of erarypiog Nes Net canlapaoed
+Becgaremets Abe ne of acres Nee contquied
+Mcrovett _ Amun won mitomt language detacton whan edieung content and pro. Net comune
+PRO GRE-CUMTVERIONS 3.9 poset muterataty ating shared fete tothe Windows Semchmdes Net confqueed
+© nent dit Socsen Nee coehgont
+Lesespton. 5, Det ents pa tee contgand
+hes pokey satiny corngur Ei Cato ndend pote tice congue
+shat of rot eater om =
+Tenet donercenbesadesss 3) Dusbinindaner bach? hee
+Serene, al
+Fyseutetopeiywnng EL oonwemuee ne
+ye : aoe jeontigent
+2 Dee paar the ts apy ma sent i Sere Nee contagated
+crmipehlinieres nasoman’ "Dew? search the wa or dpty web sre in Search er meta connec contig
+cations on srovatie eres camaet = tnatie meng of crkre deepens maoonet Net congue
+vondend, Enable thretting for entine ovat dewey Net conhgent
+E Paevent mening cemain Fe tyes Not conte
+pay acting Moston ce Fn” i Poeent nding wer-spettind lectern to he Locations mens Net coat pared
+Temeustie deers can be wdad'ts 5, Pome acing UMC locations ts mer fram Conta Paral Noe cont gum
+Meranen in ackdition, locaBOr: Cn 5 Popcent malenng when nurnng on hattery power to conserve energy ct contqueed
+Femeatle doom conte demd. — event indening cansin path Neee conbaponed
+| Ponce menang eased ata tenents Nee conto
+2 Pave maming fet eine tr cache Nee condgaied
+5 Prevent ndenng Mcrencht Other Outlook Net sotguet
+1 eevent maieneng pute fetter Net conquend
+Erte meng cache Fane hte Net coheed
+5 Daeveat cumomstion of enteved ican 0 Centre Poet Nee contend
+|, Parent cheat from query the indi rte Nee contguond
+5 Pomvent wnaamtnd Sten ane pronocet hansen Nee cont gure
+\\Eenerstes ( Stontord J
+
+Date: APR 13/2012 THAV/SIL-1 31 7
+
+Issue: 07 - AUG 11/2021 Page: 17
+© THALES AVS FRANCE SAS
