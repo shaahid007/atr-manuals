@@ -1,0 +1,12 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ATR 72 3D</title>
+<style>html,body{margin:0;height:100%;background:#111;color:#eee;font-family:system-ui}</style></head><body>
+<div id="msg">loading…</div>
+<script src="atr-parts.js"></script><!-- from the ISLAND repo -->
+<script src="real-atr72.js"></script>
+<script src="atr72-amm.js"></script>
+<script>
+(async()=>{const P=window.P3D, id=(location.hash.slice(1)||'A7-all'), m=document.getElementById('msg');
+ try{ if(P.warm) await P.warm(id,k=>m.textContent='Getting parts ready '+Math.round(k*100)+'%',()=>true);
+  m.remove(); window.V=P.open(id,{host:document.body,onClose:()=>{}}); console.log('opened', !!window.V, Object.keys(P.C).length);
+ }catch(e){m.textContent='Error: '+e.message; console.error(e);} })();
+</script></body></html>
